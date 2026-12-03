@@ -20,8 +20,11 @@ Host hostname
         ...
 ```
 
-## To show available KexAlgorithms
+## Query
 
 ```bash
 ssh -Q kex
+ssh -Q key
+ssh -Q mac
+ssh -Q cipher
 ```
