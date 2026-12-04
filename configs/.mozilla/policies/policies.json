@@ -148,7 +148,8 @@
     "ExtensionUpdate": true,
     "Extensions": {
         "Install": [
-          "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi"
+          "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi",
+          "https://addons.mozilla.org/firefox/downloads/file/4277133/better_jump_to_tab-1.1resigned1.xpi"
         ]
     },
     "HardwareAcceleration": true,
