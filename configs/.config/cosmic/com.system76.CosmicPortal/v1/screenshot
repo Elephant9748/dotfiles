@@ -1,10 +1,10 @@
 (
     save_location: Pictures,
-    choice: Rectangle,
+    choice: Output(Some("HDMI-A-1")),
     last_rectangle: Some((
-        left: 503,
-        top: 246,
-        right: 2029,
-        bottom: 1349,
+        left: 714,
+        top: 640,
+        right: 715,
+        bottom: 641,
     )),
 )
