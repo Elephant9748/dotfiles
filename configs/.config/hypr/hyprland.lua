@@ -121,7 +121,7 @@ hl.window_rule({
     match = {
         class = "Tor Browser Alpha",
     },
-    workspace = "4",
+    workspace = "5",
 })
 
 -- rpi-imager

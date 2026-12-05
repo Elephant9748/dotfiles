@@ -32,6 +32,7 @@ to-dot:
             rsync -azP $HOME/.local/share/icons/Pop configs/icons/ && \
             rsync -azP $HOME/.local/share/icons/Materia-Manjaro-2 configs/icons/ && \
             rsync -azP $HOME/.local/share/icons/breeze_cursors configs/icons/ && \
+            rsync -azP $HOME/.local/share/icons/cosmic-icons configs/icons/ && \
             # tmux
             rsync -azP $HOME/.tmux.conf configs/tmux/.tmux.conf && \
             # gitconfig
@@ -84,6 +85,7 @@ to-host:
             rsync -azP configs/.themes $HOME/ && \
             # icon
             # rsync -azP configs/icons/Pop $HOME/.local/share/icons && \
+            # rsync -azP configs/icons/cosmic-icons $HOME/.local/share/icons && \
             # rsync -azP configs/icons/breeze_cursors $HOME/.local/share/icons && \
             # rsync -azP configs/icons/Materia-Manjaro-2 $HOME/.local/share/icons && \
             rsync -azP configs/tmux/.tmux.conf $HOME/ 
@@ -117,6 +119,7 @@ to-host-sddm:
 to-host-icons:
     #!/usr/bin/env bash
     rsync -azP configs/icons/Pop $HOME/.local/share/icons && \
+    rsync -azP configs/icons/cosmic-icons $HOME/.local/share/icons && \
     rsync -azP configs/icons/breeze_cursors $HOME/.local/share/icons && \
     rsync -azP configs/icons/Materia-Manjaro-2 $HOME/.local/share/icons 
 
