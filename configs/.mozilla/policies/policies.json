@@ -160,9 +160,6 @@
       "browser.newtabpage.activity-stream.nova.enabled": {
         "Value": false
       },
-      "browser.nova.enabled": {
-        "Value": false
-      },
       "pdfjs.enableNova": {
         "Value": false
       },
