@@ -13,6 +13,7 @@
     ../../modules/hyprpaper.nix
     ../../modules/mangowm.nix
     ../../modules/gnupg25.nix
+    # ../../modules/firefox.nix
     # ../../modules/termusic.nix
   ];
 

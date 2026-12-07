@@ -11,6 +11,7 @@
     ../../modules/hyprpaper.nix
     ../../modules/mangowm.nix
     ../../modules/gnupg25.nix
+    ../../modules/firefox.nix
     # ../../modules/termusic.nix
   ];
 
@@ -36,7 +37,7 @@
     libreoffice
     obs-studio
     qutebrowser
-    firefox-devedition
+    # firefox-devedition
     wmctrl
     termusic # issue doesnt pass test need current master branch
     audacity
