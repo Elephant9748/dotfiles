@@ -21,7 +21,7 @@
           "Enabled" = true;
           "Fallback" = false;
           "Locked" = false;
-          "ProviderURL" = "https = //dns.quad9.net/dns-query";
+          "ProviderURL" = "https://dns.quad9.net/dns-query";
         };
         "DisableFeedbackCommands" = true;
         "DisableFirefoxAccounts" = true;
@@ -101,17 +101,17 @@
           "Add" = [
             {
               "Name" = "Kagi";
-              "URLTemplate" = "https = //www.kagi.com/search?q={searchTerms}";
+              "URLTemplate" = "https://www.kagi.com/search?q={searchTerms}";
               "Method" = "GET";
-              "IconURL" = "https = //kagi.com/favicon-32x32.png";
+              "IconURL" = "https://kagi.com/favicon-32x32.png";
               "Alias" = "kagi";
               "Description" = "Kagi Search";
             }
             {
               "Name" = "Brave";
-              "URLTemplate" = "https = //search.brave.com/search?q={searchTerms}";
+              "URLTemplate" = "https://search.brave.com/search?q={searchTerms}";
               "Method" = "GET";
-              "IconURL" = "https = //cdn.search.brave.com/serp/v3/_app/immutable/assets/favicon.D8QUkFNh.ico";
+              "IconURL" = "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/favicon.D8QUkFNh.ico";
               "Alias" = "brave";
               "Description" = "Brave Search";
             }
@@ -157,12 +157,12 @@
         "ExtensionUpdate" = true;
         "Extensions" = {
           "Install" = [
-            "https = //addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi"
-            "https = //addons.mozilla.org/firefox/downloads/file/4277133/better_jump_to_tab-1.1resigned1.xpi"
+            "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi"
+            "https://addons.mozilla.org/firefox/downloads/file/4277133/better_jump_to_tab-1.1resigned1.xpi"
           ];
         };
         "HardwareAcceleration" = true;
-        "preferences" = {
+        "Preferences" = {
           "toolkit.legacyUserProfileCustomizations.stylesheets" = {
             "Value" = true;
           };
@@ -176,27 +176,27 @@
             "Value" = false;
           };
           "network.http.pipelining.maxrequests" = {
-            "Value" = "8";
+            "Value" = 8;
             "Status" = "default";
           };
           "network.http.request.max-start-delay" = {
-            "Value" = "0";
+            "Value" = 0;
             "Status" = "default";
           };
           "network.http.max-connections" = {
-            "Value" = "48";
+            "Value" = 48;
             "Status" = "default";
           };
           "network.http.max-connections-per-server" = {
-            "Value" = "16";
+            "Value" = 16;
             "Status" = "default";
           };
           "network.http.max-persistent-connections-per-proxy" = {
-            "Value" = "16";
+            "Value" = 16;
             "Status" = "default";
           };
           "network.http.max-persistent-connections-per-server" = {
-            "Value" = "8";
+            "Value" = 8;
             "Status" = "default";
           };
           "browser.turbo.enabled" = {
@@ -216,7 +216,7 @@
             "Status" = "default";
           };
           "browser.cache.memory.capacity" = {
-            "Value" = "65536";
+            "Value" = 65536;
             "Status" = "default";
           };
           "ui.submenuDelay" = {
@@ -236,15 +236,15 @@
             "Status" = "default";
           };
           "network.cookie.cookieBehavior" = {
-            "Value" = "1";
+            "Value" = 1;
             "Status" = "default";
           };
           "network.cookie.lifetimePolicy" = {
-            "Value" = "3";
+            "Value" = 3;
             "Status" = "default";
           };
           "network.cookie.lifetime.days" = {
-            "Value" = "1";
+            "Value" = 1;
             "Status" = "default";
           };
           "network.dns.disablePrefetch" = {
