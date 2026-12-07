@@ -187,7 +187,7 @@ in {
         cursor_size = 16;
         cursor_theme = "breeze_cursors";
         drag_tile_to_tile = 1;
-        drag_tile_small = 1;
+        # drag_tile_small = 1;
 
         # keyboard
         repeat_rate = 25;
