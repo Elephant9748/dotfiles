@@ -78,6 +78,11 @@ build-bootloader $machine *arg:
 
 # rebuild nixos with flake apply on next boot add -L to print all jobs
 build-later $machine *arg:
+    # this is option of ssh for build with target machine
+    # bash
+    # export NIX_SSHOPTS="-i ~/.ssh/mykey"
+    # fish
+    # set -x NIX_SSHOPTS "-i ~/.ssh/pc.nix -o KexAlgorithms=mlkem768x25519-sha256"
     nixos-rebuild boot --flake .#{{ machine }} --ask-sudo-password {{ arg }}
 
 # rebuild nixos with flake apply on next boot add -L to print all jobs ONLY BOOTLOADER
