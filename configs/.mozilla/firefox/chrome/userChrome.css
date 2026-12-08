@@ -27,6 +27,7 @@
   /*stop rounded tab*/
   :root {
     --border-radius-medium: 4px !important;
+    --tab-background-color-selected: var(--toolbar-background-color) !important;
   }
 
   /* tabs on bottom of window */
@@ -142,5 +143,15 @@
   panelview.cui-widget-panelview > vbox {
     flex: 1;
     min-height: 50vh;
+  }
+
+  /*this is tab backgroun color when selected*/
+  .tabbrowser-tab[selected] > .tab-stack > .tab-background,
+  .tabbrowser-tab[multiselected] > .tab-stack > .tab-background {
+    background-color: var(
+      --toolbar-background-color,
+      var(--toolbar-bgcolor)
+    ) !important;
+    background-image: none !important;
   }
 }

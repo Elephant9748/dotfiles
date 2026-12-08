@@ -8,72 +8,10 @@
 // To change a preference value, you can either:
 // - modify it via the UI (e.g. via about:config in the browser); or
 // - set it within a user.js file in your profile.
-
 user_pref("accessibility.typeaheadfind.flashBar", 0);
 user_pref("app.installation.timestamp", "133139274582876544");
 user_pref("app.normandy.first_run", false);
 user_pref("app.normandy.migrationsApplied", 12);
-user_pref(
-  "app.normandy.startupRolloutPrefs.app.normandy.onsync_skew_sec",
-  3300,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.app.update.background.scheduling.enabled",
-  true,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.browser.migrate.showBookmarksToolbarAfterMigration",
-  true,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.extensions.formautofill.creditCards.available",
-  true,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.extensions.formautofill.creditCards.enabled",
-  true,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.extensions.formautofill.creditCards.hideui",
-  false,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.extensions.fxmonitor.enabled",
-  true,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.extensions.webcompat.disabled_shims.AdvertisingDotCom",
-  true,
-);
-user_pref("app.normandy.startupRolloutPrefs.gfx.webrender.all.qualified", true);
-user_pref(
-  "app.normandy.startupRolloutPrefs.media.videocontrols.picture-in-picture.video-toggle.mode",
-  2,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.network.http.http2.websockets",
-  false,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.network.http.spdy.websockets",
-  false,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.pdfjs.renderInteractiveForms",
-  true,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.security.bad_cert_domain_error.url_fix_enabled",
-  true,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.security.remote_settings.intermediates.downloads_per_poll",
-  3000,
-);
-user_pref(
-  "app.normandy.startupRolloutPrefs.security.sandbox.content.win32k-experiment.enrollmentStatus",
-  2,
-);
 user_pref("app.normandy.user_id", "6b51bbd1-f7b5-432a-9b0b-fd2185dbd95b");
 user_pref("app.shield.optoutstudies.enabled", false);
 user_pref("app.update.auto", false);
@@ -88,38 +26,40 @@ user_pref("app.update.download.attempts", 0);
 user_pref("app.update.elevate.attempts", 0);
 user_pref(
   "app.update.lastUpdateTime.addon-background-update-timer",
-  1785239332,
+  1796685902,
 );
 user_pref("app.update.lastUpdateTime.background-update-timer", 1741121025);
 user_pref(
   "app.update.lastUpdateTime.blocklist-background-update-timer",
   1588929052,
 );
-user_pref("app.update.lastUpdateTime.browser-cleanup-thumbnails", 1785324610);
-user_pref("app.update.lastUpdateTime.glean-addons-daily", 1785239332);
-user_pref("app.update.lastUpdateTime.recipe-client-addon-run", 1785321669);
-user_pref("app.update.lastUpdateTime.region-update-timer", 1785167715);
-user_pref("app.update.lastUpdateTime.rs-experiment-loader-timer", 1785325490);
+user_pref("app.update.lastUpdateTime.browser-cleanup-thumbnails", 1796726848);
+user_pref("app.update.lastUpdateTime.glean-addons-daily", 1796685902);
+user_pref("app.update.lastUpdateTime.legacy-heartbeat", 1796729102);
+user_pref("app.update.lastUpdateTime.recipe-client-addon-run", 1795491263);
+user_pref("app.update.lastUpdateTime.region-update-timer", 1796468481);
+user_pref("app.update.lastUpdateTime.rs-experiment-loader-timer", 1796728662);
 user_pref("app.update.lastUpdateTime.search-engine-update-timer", 1678795242);
 user_pref(
   "app.update.lastUpdateTime.services-settings-poll-changes",
-  1785239332,
+  1796685902,
 );
 user_pref("app.update.lastUpdateTime.telemetry_modules_ping", 1747941548);
 user_pref(
   "app.update.lastUpdateTime.telemetry_untrustedmodules_ping",
   1671536381,
 );
-user_pref("app.update.lastUpdateTime.xpi-signature-verification", 1785239332);
+user_pref("app.update.lastUpdateTime.xpi-signature-verification", 1796685902);
 user_pref("app.update.migrated.updateDir2.308046B0AF4A39CB", true);
 user_pref("app.update.migrated.updateDir3.308046B0AF4A39CB", true);
 user_pref("app.update.migrated.updateDir3.CA9422711AE1A81C", true);
 user_pref("app.update.service.enabled", false);
 user_pref("beacon.enabled", false);
+user_pref("browser.aboutaddons.novaThemesPickerEnabled", false);
 user_pref("browser.ai.control.default", "blocked");
 user_pref("browser.ai.control.linkPreviewKeyPoints", "blocked");
 user_pref("browser.ai.control.translations", "blocked");
-user_pref("browser.bookmarks.defaultLocation", "GIfoOGZoCUbX");
+user_pref("browser.bookmarks.defaultLocation", "oq3wqvneok5u");
 user_pref("browser.bookmarks.editDialog.confirmationHintShowCount", 8);
 user_pref("browser.bookmarks.editDialog.showForNewBookmarks", false);
 user_pref("browser.bookmarks.restore_default_bookmarks", false);
@@ -144,11 +84,11 @@ user_pref(
 );
 user_pref(
   "browser.crashReports.cleanupCheck.lastDate",
-  "2026-07-24T08:47:37.211Z",
+  "2026-12-07T03:58:25.950Z",
 );
 user_pref("browser.ctrlTab.migrated", true);
 user_pref("browser.download.autohideButton", false);
-user_pref("browser.download.lastDir", "/mnt/e/RocketISOs/Linux/tails");
+user_pref("browser.download.lastDir", "/mnt/e/RocketISOs/Linux/alpine");
 user_pref("browser.download.panel.shown", true);
 user_pref("browser.download.save_converter_index", 0);
 user_pref("browser.download.useDownloadDir", false);
@@ -161,6 +101,7 @@ user_pref(
   0,
 );
 user_pref("browser.download.viewableInternally.typeWasRegistered.avif", true);
+user_pref("browser.download.viewableInternally.typeWasRegistered.jxl", true);
 user_pref("browser.download.viewableInternally.typeWasRegistered.svg", true);
 user_pref("browser.download.viewableInternally.typeWasRegistered.webp", true);
 user_pref("browser.download.viewableInternally.typeWasRegistered.xml", true);
@@ -202,15 +143,13 @@ user_pref("browser.fixup.domainwhitelist.onlyoffice.flip", true);
 user_pref("browser.fixup.domainwhitelist.pihole.flip", true);
 user_pref("browser.fixup.domainwhitelist.radarr.flip", true);
 user_pref("browser.fixup.domainwhitelist.unblockit.its", true);
-user_pref(
-  "browser.ipProtection.locationListCache",
-  '[{"name":"United Kingdom","code":"GB","cities":[{"name":"London","code":"EGLC","servers":[{"port":2499,"hostname":"eglc860.m1.fastly-masque.net","quarantined":false,"protocols":[{"name":"connect","host":"eglc860.m1.fastly-masque.net","port":2499,"scheme":"https"}]}]}]},{"name":"Germany","code":"DE","cities":[{"name":"Munich","code":"MUC","servers":[{"port":2499,"hostname":"muc139.m1.fastly-masque.net","quarantined":false,"protocols":[{"name":"connect","host":"muc139.m1.fastly-masque.net","port":2499,"scheme":"https"}]}]}]},{"name":"CatchAll Anycast","code":"US","cities":[{"name":"USA","code":"Q30","servers":[{"port":2499,"hostname":"p.m1.fastly-masque.net","quarantined":false,"protocols":[{"name":"connect","host":"p.m1.fastly-masque.net","port":2499,"scheme":"https"}]}]}]},{"name":"France","code":"FR","cities":[{"name":"Paris","code":"LFPB","servers":[{"port":2499,"hostname":"lfpb115.m1.fastly-masque.net","quarantined":false,"protocols":[{"name":"connect","host":"lfpb115.m1.fastly-masque.net","port":2499,"scheme":"https"}]}]}]},{"name":"Canada","code":"CA","cities":[{"name":"Toronto","code":"YYZ","servers":[{"port":2499,"hostname":"yyz45.m1.fastly-masque.net","quarantined":false,"protocols":[{"name":"connect","host":"yyz45.m1.fastly-masque.net","port":2499,"scheme":"https"}]}]}]},{"name":"Recomended Location","code":"REC","cities":[{"name":"Recomended City","code":"REC","servers":[{"port":2499,"hostname":"p.m1.fastly-masque.net","quarantined":false,"protocols":[{"name":"connect","host":"p.m1.fastly-masque.net","port":2499,"scheme":"https"}]}]}]}]',
-);
+user_pref("browser.ipProtection.hasSeenFeature", true);
+user_pref("browser.ipProtection.siteRulesNormalized", true);
 user_pref("browser.laterrun.bookkeeping.profileCreationTime", 1531641733);
 user_pref("browser.laterrun.bookkeeping.sessionCount", 51);
 user_pref("browser.laterrun.bookkeeping.updateAppliedTime", 1741121050);
 user_pref("browser.launcherProcess.enabled", true);
-user_pref("browser.migration.version", 177);
+user_pref("browser.migration.version", 185);
 user_pref("browser.ml.chat.enabled", false);
 user_pref("browser.ml.chat.hideLocalhost", false);
 user_pref("browser.ml.chat.menu", false);
@@ -259,6 +198,7 @@ user_pref(
   "browser.newtabpage.activity-stream.newtabWallpapers.user.enabled.migrated",
   true,
 );
+user_pref("browser.newtabpage.activity-stream.nova.enabled", false);
 user_pref("browser.newtabpage.activity-stream.showSearch", false);
 user_pref("browser.newtabpage.activity-stream.showSponsored", false);
 user_pref("browser.newtabpage.activity-stream.showSponsoredCheckboxes", false);
@@ -273,7 +213,8 @@ user_pref(
   '[{"url":"https://google.com","label":"@google","searchTopSite":true},{"url":"https://www.youtube.com/","label":"youtube","baseDomain":"youtube.com"}]',
 );
 user_pref("browser.newtabpage.storageVersion", 1);
-user_pref("browser.open.lastDir", "/home/rigel/Downloads/screenshot");
+user_pref("browser.nova.enabled", false);
+user_pref("browser.open.lastDir", "/home/rigel/kdenlive");
 user_pref(
   "browser.pageActions.persistedActions",
   '{"version":1,"ids":["bookmark","_testpilot-containers"],"idsInUrlbar":["_testpilot-containers","bookmark"],"idsInUrlbarPreProton":["pocket","bookmark"]}',
@@ -293,7 +234,7 @@ user_pref("browser.privacySegmentation.createdShortcut", true);
 user_pref("browser.profiles.created", true);
 user_pref("browser.protections_panel.infoMessage.seen", true);
 user_pref("browser.proton.toolbar.version", 3);
-user_pref("browser.region.update.updated", 1785167717);
+user_pref("browser.region.update.updated", 1796468482);
 user_pref("browser.rights.3.shown", true);
 user_pref("browser.safebrowsing.malware.enabled", false);
 user_pref("browser.safebrowsing.phishing.enabled", false);
@@ -307,11 +248,11 @@ user_pref(
 );
 user_pref(
   "browser.safebrowsing.provider.mozilla.lastupdatetime",
-  "1785321643205",
+  "1796729077160",
 );
 user_pref(
   "browser.safebrowsing.provider.mozilla.nextupdatetime",
-  "1785343243205",
+  "1796750677160",
 );
 user_pref("browser.search.countryCode", "ID");
 user_pref("browser.search.region", "ID");
@@ -324,11 +265,11 @@ user_pref("browser.search.suggest.enabled", false);
 user_pref("browser.search.totalSearches", 101);
 user_pref("browser.search.update", false);
 user_pref("browser.search.visualSearch.featureGate", false);
-user_pref("browser.sessionstore.upgradeBackup.latestBuildID", "20260727155516");
-user_pref("browser.settings-redesign.promo.dismissed", true);
+user_pref("browser.sessionstore.upgradeBackup.latestBuildID", "20261207204500");
 user_pref("browser.shell.checkDefaultBrowser", true);
 user_pref("browser.shell.didSkipDefaultBrowserCheckOnFirstRun", true);
-user_pref("browser.shell.mostRecentDateSetAsDefault", "1785325288");
+user_pref("browser.shell.mostRecentDateSetAsDefault", "1796728659");
+user_pref("browser.shell.mostRecentDefaultPromptSeen", "1795657915");
 user_pref("browser.slowStartup.averageTime", 10860);
 user_pref("browser.slowStartup.samples", 3);
 user_pref("browser.smartwindow.endpoint", "");
@@ -340,9 +281,9 @@ user_pref("browser.smartwindow.showThemesNotice", false);
 user_pref("browser.smartwindow.sidebar.openByDefault", false);
 user_pref("browser.smartwindow.worldcup.endpointURL", "");
 user_pref("browser.startup.couldRestoreSession.count", 2);
-user_pref("browser.startup.homepage_override.buildID", "20260727155516");
-user_pref("browser.startup.homepage_override.mstone", "154.0");
-user_pref("browser.startup.lastColdStartupCheck", 1785325289);
+user_pref("browser.startup.homepage_override.buildID", "20261207204500");
+user_pref("browser.startup.homepage_override.mstone", "163.0");
+user_pref("browser.startup.lastColdStartupCheck", 1796728660);
 user_pref("browser.startup.page", 3);
 user_pref("browser.startup.upgradeDialog.version", 106);
 user_pref("browser.tabs.firefox-view", false);
@@ -376,13 +317,14 @@ user_pref(
 );
 user_pref(
   "browser.uiCustomization.state",
-  '{"placements":{"widget-overflow-fixed-list":[],"unified-extensions-area":[],"nav-bar":["back-button","forward-button","stop-reload-button","vertical-spacer","customizableui-special-spring25","urlbar-container","customizableui-special-spring24","developer-button","screenshot-button","downloads-button","add-ons-button","_testpilot-containers-browser-action","dum_dark_mode00_earendel-browser-action","_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action","_d10d0bf8-f5b5-c8b4-a8b2-2b9879e08c5d_-browser-action","_62c1d54c-f371-4d89-8e07-69e67c8ebea8_-browser-action","_react-devtools-browser-action","_c3c10168-4186-445c-9c5b-63f12b8e2c87_-browser-action","_16a49f65-1369-4839-a5ef-db2581e08b16_-browser-action","keepassxc-browser_keepassxc_org-browser-action","_3dce78ca-2a07-4017-9111-998d4f826625_-browser-action","fxa-toolbar-menu-button","_ce741827-b6d9-415a-a8ea-be83f96d6b0d_-browser-action","jid1-93cwpmrbvpjrqa_jetpack-browser-action","_contain-facebook-browser-action","_16b9aac1-6338-4721-8539-5ab0c5b5809a_-browser-action","webextension_metamask_io-browser-action","jid1-aqqsmbyb0a8adg_jetpack-browser-action","jid1-mnnxcxisbpnsxq_jetpack-browser-action","jid1-bofifl9vbdl2zq_jetpack-browser-action","https-everywhere_eff_org-browser-action","_a6c4a591-f1b2-4f03-b3ff-767e5bedf4e7_-browser-action","_d19a89b9-76c1-4a61-bcd4-49e8de916403_-browser-action","ublock0_raymondhill_net-browser-action","reset-pbm-toolbar-button","382ec52c0493ad2d484ac5345a490bfb6e8f8a0f_temporary-addon-browser-action","unified-extensions-button"],"toolbar-menubar":["menubar-items"],"TabsToolbar":["tabbrowser-tabs","new-tab-button","alltabs-button","ai-window-toggle"],"vertical-tabs":[],"PersonalToolbar":["managed-bookmarks","personal-bookmarks"]},"seen":["developer-button","webide-button","_d10d0bf8-f5b5-c8b4-a8b2-2b9879e08c5d_-browser-action","feed-button","_react-devtools-browser-action","_c3c10168-4186-445c-9c5b-63f12b8e2c87_-browser-action","_16a49f65-1369-4839-a5ef-db2581e08b16_-browser-action","_ce741827-b6d9-415a-a8ea-be83f96d6b0d_-browser-action","jid1-93cwpmrbvpjrqa_jetpack-browser-action","_contain-facebook-browser-action","_16b9aac1-6338-4721-8539-5ab0c5b5809a_-browser-action","_testpilot-containers-browser-action","hey_rubenvara_io-browser-action","_62c1d54c-f371-4d89-8e07-69e67c8ebea8_-browser-action","save-to-pocket-button","webextension_metamask_io-browser-action","jid1-aqqsmbyb0a8adg_jetpack-browser-action","_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action","jid1-mnnxcxisbpnsxq_jetpack-browser-action","jid1-bofifl9vbdl2zq_jetpack-browser-action","ublock0_raymondhill_net-browser-action","https-everywhere_eff_org-browser-action","profiler-button","_a6c4a591-f1b2-4f03-b3ff-767e5bedf4e7_-browser-action","_d19a89b9-76c1-4a61-bcd4-49e8de916403_-browser-action","382ec52c0493ad2d484ac5345a490bfb6e8f8a0f_temporary-addon-browser-action","dum_dark_mode00_earendel-browser-action","keepassxc-browser_keepassxc_org-browser-action","_3dce78ca-2a07-4017-9111-998d4f826625_-browser-action","screenshot-button","reset-pbm-toolbar-button","ai-window-toggle"],"dirtyAreaCache":["PersonalToolbar","nav-bar","toolbar-menubar","TabsToolbar","unified-extensions-area","vertical-tabs"],"currentVersion":25,"newElementCount":49}',
+  '{"placements":{"widget-overflow-fixed-list":[],"unified-extensions-area":[],"nav-bar":["back-button","forward-button","stop-reload-button","vertical-spacer","customizableui-special-spring25","urlbar-container","customizableui-special-spring24","developer-button","screenshot-button","downloads-button","add-ons-button","_testpilot-containers-browser-action","dum_dark_mode00_earendel-browser-action","_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action","_d10d0bf8-f5b5-c8b4-a8b2-2b9879e08c5d_-browser-action","_62c1d54c-f371-4d89-8e07-69e67c8ebea8_-browser-action","_react-devtools-browser-action","_c3c10168-4186-445c-9c5b-63f12b8e2c87_-browser-action","_16a49f65-1369-4839-a5ef-db2581e08b16_-browser-action","keepassxc-browser_keepassxc_org-browser-action","_3dce78ca-2a07-4017-9111-998d4f826625_-browser-action","fxa-toolbar-menu-button","_ce741827-b6d9-415a-a8ea-be83f96d6b0d_-browser-action","jid1-93cwpmrbvpjrqa_jetpack-browser-action","_contain-facebook-browser-action","_16b9aac1-6338-4721-8539-5ab0c5b5809a_-browser-action","webextension_metamask_io-browser-action","jid1-aqqsmbyb0a8adg_jetpack-browser-action","jid1-mnnxcxisbpnsxq_jetpack-browser-action","jid1-bofifl9vbdl2zq_jetpack-browser-action","https-everywhere_eff_org-browser-action","_a6c4a591-f1b2-4f03-b3ff-767e5bedf4e7_-browser-action","_d19a89b9-76c1-4a61-bcd4-49e8de916403_-browser-action","ublock0_raymondhill_net-browser-action","reset-pbm-toolbar-button","382ec52c0493ad2d484ac5345a490bfb6e8f8a0f_temporary-addon-browser-action","unified-extensions-button"],"toolbar-menubar":["menubar-items"],"TabsToolbar":["tabbrowser-tabs","new-tab-button","customizableui-special-spring50","alltabs-button","smartwindow-group-tabs-button","ai-window-toggle"],"vertical-tabs":[],"PersonalToolbar":["managed-bookmarks","personal-bookmarks"]},"seen":["developer-button","webide-button","_d10d0bf8-f5b5-c8b4-a8b2-2b9879e08c5d_-browser-action","feed-button","_react-devtools-browser-action","_c3c10168-4186-445c-9c5b-63f12b8e2c87_-browser-action","_16a49f65-1369-4839-a5ef-db2581e08b16_-browser-action","_ce741827-b6d9-415a-a8ea-be83f96d6b0d_-browser-action","jid1-93cwpmrbvpjrqa_jetpack-browser-action","_contain-facebook-browser-action","_16b9aac1-6338-4721-8539-5ab0c5b5809a_-browser-action","_testpilot-containers-browser-action","hey_rubenvara_io-browser-action","_62c1d54c-f371-4d89-8e07-69e67c8ebea8_-browser-action","save-to-pocket-button","webextension_metamask_io-browser-action","jid1-aqqsmbyb0a8adg_jetpack-browser-action","_446900e4-71c2-419f-a6a7-df9c091e268b_-browser-action","jid1-mnnxcxisbpnsxq_jetpack-browser-action","jid1-bofifl9vbdl2zq_jetpack-browser-action","ublock0_raymondhill_net-browser-action","https-everywhere_eff_org-browser-action","profiler-button","_a6c4a591-f1b2-4f03-b3ff-767e5bedf4e7_-browser-action","_d19a89b9-76c1-4a61-bcd4-49e8de916403_-browser-action","382ec52c0493ad2d484ac5345a490bfb6e8f8a0f_temporary-addon-browser-action","dum_dark_mode00_earendel-browser-action","keepassxc-browser_keepassxc_org-browser-action","_3dce78ca-2a07-4017-9111-998d4f826625_-browser-action","screenshot-button","reset-pbm-toolbar-button","ai-window-toggle"],"dirtyAreaCache":["PersonalToolbar","nav-bar","toolbar-menubar","TabsToolbar","unified-extensions-area","vertical-tabs"],"currentVersion":28,"newElementCount":51}',
 );
 user_pref("browser.uidensity", 1);
 user_pref("browser.urlbar.autocomplete.enabled", true);
-user_pref("browser.urlbar.lastUrlbarSearchSeconds", 1785325256);
+user_pref("browser.urlbar.lastUrlbarSearchSeconds", 1796726237);
 user_pref("browser.urlbar.quicksuggest.migrationVersion", 7);
 user_pref("browser.urlbar.quicksuggest.scenario", "history");
+user_pref("browser.urlbar.recentsearches.lastDefaultChanged", "1794352429206");
 user_pref(
   "browser.urlbar.resultBuckets",
   '{"children":[{"maxResultCount":1,"children":[{"group":"heuristicTest"},{"group":"heuristicExtension"},{"group":"heuristicSearchTip"},{"group":"heuristicOmnibox"},{"group":"heuristicUnifiedComplete"},{"group":"heuristicAutofill"},{"group":"heuristicTokenAliasEngine"},{"group":"heuristicFallback"}]},{"group":"extension","maxResultCount":5},{"flexChildren":true,"children":[{"flexChildren":true,"children":[{"flex":2,"group":"formHistory"},{"flex":4,"group":"remoteSuggestion"},{"flex":0,"group":"tailSuggestion"}],"flex":2},{"group":"general","flex":1}]}]}',
@@ -403,11 +345,13 @@ user_pref("browser.urlbar.tipShownCount.searchTip_onboard", 4);
 user_pref("browser.urlbar.tipShownCount.searchTip_persist", 4);
 user_pref("browser.urlbar.tipShownCount.searchTip_redirect", 4);
 user_pref("browser.urlbar.tipShownCount.tabToSearch", 60);
+user_pref("browser.urlbar.trackerCountShown", true);
 user_pref("browser.urlbar.unifiedSearchButton.always", true);
 user_pref("captchadetection.hasUnsubmittedData", false);
-user_pref("captchadetection.lastSubmission", 1783403);
+user_pref("captchadetection.lastSubmission", 1791303);
 user_pref("content.interrupt.parsing", true);
 user_pref("content.max.tokenizing.time", 2250000);
+user_pref("content.notify.ontimer", true);
 user_pref("content.switch.threshold", 750000);
 user_pref(
   "datareporting.dau.cachedUsageProfileGroupID",
@@ -443,12 +387,11 @@ user_pref("devtools.debugger.prefs-schema-version", 11);
 user_pref("devtools.debugger.remote-enabled", false);
 user_pref("devtools.debugger.start-panel-size", 211);
 user_pref("devtools.everOpened", true);
-user_pref("devtools.inspector.activeSidebar", "fontinspector");
-user_pref("devtools.inspector.selectedSidebar", "fontinspector");
+user_pref("devtools.inspector.activeSidebar", "computedview");
+user_pref("devtools.inspector.selectedSidebar", "computedview");
 user_pref("devtools.inspector.show-three-pane-tooltip", false);
 user_pref("devtools.inspector.show_pseudo_elements", true);
 user_pref("devtools.inspector.three-pane-first-run", false);
-user_pref("devtools.layout.boxmodel.opened", false);
 user_pref(
   "devtools.netmonitor.columnsData",
   '[{"name":"status","minWidth":30,"width":6.25},{"name":"method","minWidth":30,"width":16.99},{"name":"domain","minWidth":30,"width":12.76},{"name":"file","minWidth":30,"width":15.96},{"name":"cause","minWidth":30,"width":13.22},{"name":"type","minWidth":30,"width":5.41},{"name":"transferred","minWidth":30,"width":5.38},{"name":"contentSize","minWidth":30,"width":5.41},{"name":"waterfall","minWidth":150,"width":1.47},{"name":"initiator","minWidth":30,"width":30.37}]',
@@ -458,15 +401,16 @@ user_pref("devtools.netmonitor.panes-network-details-height", 50);
 user_pref("devtools.netmonitor.panes-network-details-width", 666);
 user_pref("devtools.onboarding.telemetry.logged", false);
 user_pref("devtools.performance.new-panel-onboarding", false);
+user_pref("devtools.performance.popup.intro-displayed", true);
 user_pref("devtools.performance.recording.entries", 134217728);
 user_pref(
   "devtools.performance.recording.features",
-  '["screenshots","js","stackwalk","cpu","processcpu","memory"]',
+  '["screenshots","js","stackwalk","processcpu","memory"]',
 );
 user_pref("devtools.performance.recording.preset", "firefox-platform");
 user_pref(
   "devtools.performance.recording.threads",
-  '["GeckoMain","Compositor","Renderer","SwComposite","DOM Worker"]',
+  '["GeckoMain","Compositor","Renderer","SwComposite","DOM Worker","onnx_worker","llama.cpp","Parakeet","TextGenerator"]',
 );
 user_pref("devtools.performance.ui.show-platform-data", true);
 user_pref(
@@ -490,6 +434,7 @@ user_pref(
 user_pref("devtools.theme", "dark");
 user_pref("devtools.toolbox.footer.height", 439);
 user_pref("devtools.toolbox.previousHost", "window");
+user_pref("devtools.toolbox.selectedTool", "styleeditor");
 user_pref("devtools.toolbox.sidebar.width", 1485);
 user_pref("devtools.toolbox.splitconsoleHeight", 427);
 user_pref(
@@ -497,8 +442,8 @@ user_pref(
   "inspector,webconsole,jsdebugger,styleeditor,performance,memory,netmonitor,storage,{d10d0bf8-f5b5-c8b4-a8b2-2b9879e08c5d},accessibility",
 );
 user_pref("devtools.toolsidebar-height.inspector", 362);
-user_pref("devtools.toolsidebar-width.inspector", 779);
-user_pref("devtools.toolsidebar-width.inspector.splitsidebar", 458);
+user_pref("devtools.toolsidebar-width.inspector", 990);
+user_pref("devtools.toolsidebar-width.inspector.splitsidebar", 529);
 user_pref("devtools.webconsole.filter.css", true);
 user_pref("devtools.webconsole.filter.net", true);
 user_pref("devtools.webconsole.filter.netxhr", true);
@@ -513,7 +458,7 @@ user_pref(
   true,
 );
 user_pref("distribution.archlinux.bookmarksProcessed", true);
-user_pref("distribution.iniFile.exists.appversion", "154.0");
+user_pref("distribution.iniFile.exists.appversion", "163.0");
 user_pref("distribution.iniFile.exists.value", true);
 user_pref("doh-rollout.balrog-migration-done", true);
 user_pref("doh-rollout.disable-heuristics", true);
@@ -524,7 +469,7 @@ user_pref("doh-rollout.home-region", "ID");
 user_pref("doh-rollout.skipHeuristicsCheck", true);
 user_pref("dom.event.clipboardevents.enabled", false);
 user_pref("dom.forms.autocomplete.formautofill", true);
-user_pref("dom.push.userAgentID", "6ff46991edc145888c4e6ebe3f0cc6e6");
+user_pref("dom.push.userAgentID", "4fc344f4d2b04756add92f07ac63ded8");
 user_pref("dom.security.https_only_mode", true);
 user_pref("dom.security.https_only_mode_ever_enabled", true);
 user_pref("dom.security.https_only_mode_ever_enabled_pbm", true);
@@ -536,12 +481,20 @@ user_pref("extensions.colorway-builtin-themes-cleanup", 1);
 user_pref("extensions.databaseSchema", 37);
 user_pref("extensions.formautofill.creditCards.enabled", false);
 user_pref("extensions.fxmonitor.firstAlertShown", true);
-user_pref("extensions.getAddons.cache.lastUpdate", 1785239333);
+user_pref("extensions.getAddons.cache.lastUpdate", 1796685903);
 user_pref("extensions.getAddons.databaseSchema", 6);
+user_pref(
+  "extensions.htmlaboutaddons.themes-listview.disabled-themes-expanded",
+  true,
+);
+user_pref(
+  "extensions.htmlaboutaddons.themes-listview.recommended-themes-expanded",
+  true,
+);
 user_pref("extensions.incognito.migrated", true);
-user_pref("extensions.lastAppBuildId", "20260727155516");
-user_pref("extensions.lastAppVersion", "154.0");
-user_pref("extensions.lastPlatformVersion", "154.0");
+user_pref("extensions.lastAppBuildId", "20261207204500");
+user_pref("extensions.lastAppVersion", "163.0");
+user_pref("extensions.lastPlatformVersion", "163.0");
 user_pref("extensions.ml.enabled", false);
 user_pref("extensions.pendingOperations", false);
 user_pref(
@@ -569,7 +522,7 @@ user_pref(
 );
 user_pref("extensions.ui.dictionary.hidden", true);
 user_pref("extensions.ui.extension.hidden", false);
-user_pref("extensions.ui.lastCategory", "addons://list/plugin");
+user_pref("extensions.ui.lastCategory", "addons://list/extension");
 user_pref("extensions.ui.locale.hidden", true);
 user_pref("extensions.ui.mlmodel.hidden", true);
 user_pref("extensions.ui.sitepermission.hidden", true);
@@ -599,7 +552,7 @@ user_pref(
 );
 user_pref(
   "extensions.webextensions.uuids",
-  '{"webcompat@mozilla.org":"9a310967-e580-48bf-b3e8-4eafebbc122d","screenshots@mozilla.org":"a662e84c-05f2-4a01-b3e3-8e74c4c084d4","formautofill@mozilla.org":"546ba29a-892b-45d7-bdc5-ee3822c08211","webcompat-reporter@mozilla.org":"652f3c32-3e94-4a3a-858e-161b26ef7f8e","baidu-code-update@mozillaonline.com":"62ce5c9c-e45e-406e-b2e8-881d91e668de","fxmonitor@mozilla.org":"a0057eb5-42ad-4bd3-9bc6-ebe7cff8b64c","default-theme@mozilla.org":"227d24ed-9013-4ed4-ade4-6e994f387ee1","twitter@search.mozilla.org":"16243808-7b21-4670-947f-f1e32c323ea5","doh-rollout@mozilla.org":"1a4c3d64-9465-48a1-aa10-341bcc5b939b","firefox-compact-dark@mozilla.org":"cecc48e4-315c-4455-9e44-fc342861bb37","firefox-compact-light@mozilla.org":"2022b779-10b5-4678-8186-c2ea0f1153b1","@testpilot-containers":"cc3c87a0-ecb6-4af7-812a-230e27c5de6c","firefox-alpenglow@mozilla.org":"e83dced7-d268-432c-b36f-4309cf36299d","pictureinpicture@mozilla.org":"126c5301-978c-477d-bff2-09d4dbcb1612","addons-search-detection@mozilla.com":"58560e48-df23-4853-ad70-382931b9e23c","proxy-failover@mozilla.com":"a253df91-200f-4488-8553-3840efb5c29b","uBlock0@raymondhill.net":"0c5cfe19-1811-44d2-9380-9d55d5a9ddeb","https-everywhere-eff@eff.org":"71d65a6a-86ad-4efc-b329-3f45ee5880a5","https-everywhere@eff.org":"dca222eb-5cfa-4163-a1c5-ea947abd6ed6","jid1-ZAdIEUB7XOzOJw@jetpack":"44b559f1-0339-406c-9bd6-6a9e7dfc7fec","6014eae14a551d16ecf6de85e67f11ced3327378@temporary-addon":"26d7d16d-82e0-4b42-b5bc-eb2661d75f63","382ec52c0493ad2d484ac5345a490bfb6e8f8a0f@temporary-addon":"af8f6fb9-361f-4e3e-ae1b-190e6d464270","dum_dark_mode00@earendel":"92759897-5f2d-4c67-bcf5-32905d2c13e1","{446900e4-71c2-419f-a6a7-df9c091e268b}":"a38b3948-84d6-4ddc-9a5b-914322e8b28d","newtab@mozilla.org":"b9e780d4-d4aa-4e4b-9816-d8f744e3c1a9","{e97a4d1c-4f20-457d-8f4b-473790665413}":"79ba6b60-5022-4647-ab02-d4a1bf1d9852","data-leak-blocker@mozilla.com":"60876711-df72-44ea-96ce-f4c416a57c5f","ipp-activator@mozilla.com":"09fab340-2c57-48ce-9d69-1302c4b08cca"}',
+  '{"webcompat@mozilla.org":"9a310967-e580-48bf-b3e8-4eafebbc122d","screenshots@mozilla.org":"a662e84c-05f2-4a01-b3e3-8e74c4c084d4","formautofill@mozilla.org":"546ba29a-892b-45d7-bdc5-ee3822c08211","webcompat-reporter@mozilla.org":"652f3c32-3e94-4a3a-858e-161b26ef7f8e","baidu-code-update@mozillaonline.com":"62ce5c9c-e45e-406e-b2e8-881d91e668de","fxmonitor@mozilla.org":"a0057eb5-42ad-4bd3-9bc6-ebe7cff8b64c","default-theme@mozilla.org":"227d24ed-9013-4ed4-ade4-6e994f387ee1","twitter@search.mozilla.org":"16243808-7b21-4670-947f-f1e32c323ea5","doh-rollout@mozilla.org":"1a4c3d64-9465-48a1-aa10-341bcc5b939b","firefox-compact-dark@mozilla.org":"cecc48e4-315c-4455-9e44-fc342861bb37","firefox-compact-light@mozilla.org":"2022b779-10b5-4678-8186-c2ea0f1153b1","firefox-alpenglow@mozilla.org":"e83dced7-d268-432c-b36f-4309cf36299d","pictureinpicture@mozilla.org":"126c5301-978c-477d-bff2-09d4dbcb1612","addons-search-detection@mozilla.com":"58560e48-df23-4853-ad70-382931b9e23c","proxy-failover@mozilla.com":"a253df91-200f-4488-8553-3840efb5c29b","uBlock0@raymondhill.net":"0c5cfe19-1811-44d2-9380-9d55d5a9ddeb","https-everywhere-eff@eff.org":"71d65a6a-86ad-4efc-b329-3f45ee5880a5","https-everywhere@eff.org":"dca222eb-5cfa-4163-a1c5-ea947abd6ed6","jid1-ZAdIEUB7XOzOJw@jetpack":"44b559f1-0339-406c-9bd6-6a9e7dfc7fec","6014eae14a551d16ecf6de85e67f11ced3327378@temporary-addon":"26d7d16d-82e0-4b42-b5bc-eb2661d75f63","382ec52c0493ad2d484ac5345a490bfb6e8f8a0f@temporary-addon":"af8f6fb9-361f-4e3e-ae1b-190e6d464270","dum_dark_mode00@earendel":"92759897-5f2d-4c67-bcf5-32905d2c13e1","{446900e4-71c2-419f-a6a7-df9c091e268b}":"a38b3948-84d6-4ddc-9a5b-914322e8b28d","newtab@mozilla.org":"b9e780d4-d4aa-4e4b-9816-d8f744e3c1a9","{e97a4d1c-4f20-457d-8f4b-473790665413}":"79ba6b60-5022-4647-ab02-d4a1bf1d9852","data-leak-blocker@mozilla.com":"60876711-df72-44ea-96ce-f4c416a57c5f","ipp-activator@mozilla.com":"09fab340-2c57-48ce-9d69-1302c4b08cca","@testpilot-containers":"6373d19e-ed28-4e3e-abc2-f3c05f9a341d"}',
 );
 user_pref("findbar.highlightAll", true);
 user_pref("fission.experiment.max-origins.last-disqualified", 0);
@@ -635,7 +588,7 @@ user_pref(
 );
 user_pref("identity.fxaccounts.enabled", false);
 user_pref("identity.fxaccounts.toolbar.accessed", true);
-user_pref("idle.lastDailyNotification", 1785238349);
+user_pref("idle.lastDailyNotification", 1796727758);
 user_pref("layers.mlgpu.sanity-test-failed", true);
 user_pref("layout.css.font-variant-emoji.enabled", false);
 user_pref("layout.css.prefers-color-scheme.content-override", 0);
@@ -658,14 +611,15 @@ user_pref("media.gmp-gmpopenh264.lastDownloadFailed", 1705231468);
 user_pref("media.gmp-gmpopenh264.lastInstallStart", 1742243220);
 user_pref("media.gmp-gmpopenh264.lastUpdate", 1742243222);
 user_pref("media.gmp-gmpopenh264.version", "2.6.0");
-user_pref("media.gmp-manager.buildID", "20260727155516");
-user_pref("media.gmp-manager.lastCheck", 1785321006);
-user_pref("media.gmp-manager.lastEmptyCheck", 1785321006);
+user_pref("media.gmp-manager.buildID", "20261207204500");
+user_pref("media.gmp-manager.lastCheck", 1796686777);
+user_pref("media.gmp-manager.lastEmptyCheck", 1796686777);
 user_pref("media.gmp.storage.version.observed", 1);
 user_pref("media.hardware-video-decoding.failed", false);
 user_pref("media.navigator.enabled", false);
 user_pref("media.peerconnection.enabled", false);
 user_pref("media.videocontrols.picture-in-picture.video-toggle.has-used", true);
+user_pref("messaging-system.activeWebPushSubscriptionCount", 0);
 user_pref("network.captive-portal-service.enabled", false);
 user_pref("network.cookie.CHIPS.lastMigrateDatabase", 2);
 user_pref("network.cookie.cookieBehavior", 1);
@@ -691,10 +645,7 @@ user_pref("network.proxy.socks5_remote_dns", false);
 user_pref("network.proxy.socks_port", 9150);
 user_pref("network.proxy.type", 4);
 user_pref("network.trr.blocklist_cleanup_done", true);
-user_pref(
-  "network.trr.custom_uri",
-  "https://extended.dns.mullvad.net/dns-query",
-);
+user_pref("network.trr.custom_uri", "https://dns.quad9.net/dns-query");
 user_pref(
   "network.trr.default_provider_uri",
   "https://extended.dns.mullvad.net/dns-query",
@@ -703,19 +654,21 @@ user_pref("network.trr.excluded-", true);
 user_pref("network.trr.excluded-domain", true);
 user_pref(
   "network.trr.excluded-domains",
-  "jackett.flip,radarr.flip,sonarr.flip,locahost,dash.flip,nault.flip,pwndrop.flip,127.0.0.1",
+  "jackett.flip,radarr.flip,sonarr.flip,locahost,dash.flip,nault.flip,pwndrop.flip,127.0.0.1, nadyaportal.duckdns.org, katerouter.duckdns.org, katerouter.duckdns.org",
 );
 user_pref("network.trr.mode", 3);
-user_pref("network.trr.uri", "https://extended.dns.mullvad.net/dns-query");
+user_pref("network.trr.uri", "https://dns.quad9.net/dns-query");
 user_pref("nimbus.firstUpdateComplete", true);
 user_pref("nimbus.migrations.after-remote-settings-update", 0);
-user_pref("nimbus.migrations.after-store-initialized", 5);
-user_pref("nimbus.migrations.init-started", 1);
+user_pref("nimbus.migrations.after-store-initialized", 7);
+user_pref("nimbus.migrations.init-started", 2);
 user_pref("nimbus.profileId", "c5316043-272f-41e5-b067-eef4c663aa21");
 user_pref("nimbus.rollouts.enabled", false);
 user_pref("pdfjs.enableAltTextForEnglish", true);
+user_pref("pdfjs.enableNova", false);
 user_pref("pdfjs.enabledCache.initialized", true);
 user_pref("pdfjs.enabledCache.state", true);
+user_pref("pdfjs.featuresNotificationImpressionCount", 2);
 user_pref("pdfjs.migrationVersion", 2);
 user_pref("pdfjs.previousHandler.alwaysAskBeforeHandling", true);
 user_pref("pdfjs.previousHandler.preferredAction", 4);
@@ -723,7 +676,7 @@ user_pref(
   "permissions.eventTelemetry.salt",
   "{8f2a284c-5962-4175-aa70-8703fc28f077}",
 );
-user_pref("places.database.lastMaintenance", 1785238349);
+user_pref("places.database.lastMaintenance", 1796378043);
 user_pref("places.history.expiration.transient_current_max_pages", 68326);
 user_pref("plugin.disable_full_page_plugin_for_types", "application/pdf");
 user_pref("plugin.expose_full_path", true);
@@ -964,7 +917,7 @@ user_pref("privacy.firstparty.isolate", true);
 user_pref("privacy.history.custom", true);
 user_pref("privacy.popups.showBrowserMessage", false);
 user_pref("privacy.purge_trackers.date_in_cookie_database", "0");
-user_pref("privacy.purge_trackers.last_purge", "1785238349599");
+user_pref("privacy.purge_trackers.last_purge", "1796727758865");
 user_pref("privacy.query_stripping.enabled", true);
 user_pref("privacy.query_stripping.enabled.pbmode", true);
 user_pref("privacy.resistFingerprinting", true);
@@ -989,7 +942,10 @@ user_pref("privacy.resistFingerprinting.spoofOsInUserAgentHeader", false);
 user_pref("privacy.resistFingerprinting.target_video_res", 480);
 user_pref("privacy.resistFingerprinting.testGranularityMask", 0);
 user_pref("privacy.sanitize.clearOnShutdown.hasMigratedToNewPrefs3", true);
-user_pref("privacy.sanitize.pending", "[]");
+user_pref(
+  "privacy.sanitize.pending",
+  '[{"id":"newtab-container","itemsToClear":[],"options":{}}]',
+);
 user_pref("privacy.sanitize.timeSpan", 0);
 user_pref("privacy.socialtracking.notification.counter", 1);
 user_pref("privacy.socialtracking.notification.enabled", false);
@@ -1038,217 +994,237 @@ user_pref("services.blocklist.pinning.checked", 1626202016);
 user_pref("services.blocklist.plugins.checked", 1622566700);
 user_pref(
   "services.settings.base_attachments_url",
-  "https://firefox.settings.services.mozilla.com/v1|https://firefox-settings-attachments.cdn.mozilla.net/",
+  "https://firefox.settings.services.mozilla.com/v2|https://firefox-settings-attachments.cdn.mozilla.net/",
 );
 user_pref(
   "services.settings.blocklists.addons-bloomfilters.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.blocklists.gfx.last_check", 1785325368);
-user_pref("services.settings.clock_skew_seconds", 1146);
-user_pref("services.settings.last_etag", "1785313108876");
-user_pref("services.settings.last_update_seconds", 1785324122);
+user_pref("services.settings.blocklists.gfx.last_check", 1796721954);
+user_pref("services.settings.clock_skew_seconds", -1747);
+user_pref("services.settings.last_etag", "1796711828061");
+user_pref("services.settings.last_update_seconds", 1796724443);
+user_pref("services.settings.main.addons-approved-fxa.last_check", 1796721954);
 user_pref(
   "services.settings.main.addons-data-leak-blocker-domains.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.addons-manager-settings.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.ai-window-prompts.last_check", 1785325368);
+user_pref("services.settings.main.ai-window-prompts.last_check", 1796721954);
 user_pref(
   "services.settings.main.anti-tracking-url-decoration.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.bounce-tracking-protection-exceptions.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref("services.settings.main.cfr-fxa.last_check", 1634295597);
-user_pref("services.settings.main.cfr.last_check", 1785325368);
+user_pref("services.settings.main.cfr.last_check", 1796721954);
 user_pref(
   "services.settings.main.cookie-banner-rules-list.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.crash-reports-ondemand.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.devtools-compatibility-browsers.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.devtools-devices.last_check", 1785325368);
-user_pref("services.settings.main.doh-config.last_check", 1785325368);
-user_pref("services.settings.main.doh-providers.last_check", 1785325368);
+user_pref("services.settings.main.devtools-devices.last_check", 1796721954);
+user_pref("services.settings.main.doh-config.last_check", 1796721954);
+user_pref("services.settings.main.doh-providers.last_check", 1796721954);
 user_pref(
   "services.settings.main.fingerprinting-protection-overrides.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.fxmonitor-breaches.last_check", 1785325368);
-user_pref("services.settings.main.hijack-blocklists.last_check", 1785325368);
+user_pref("services.settings.main.fxmonitor-breaches.last_check", 1796721954);
+user_pref("services.settings.main.hijack-blocklists.last_check", 1796721954);
 user_pref(
   "services.settings.main.language-dictionaries.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.message-groups.last_check", 1785325368);
+user_pref("services.settings.main.message-groups.last_check", 1796721954);
 user_pref(
   "services.settings.main.messaging-experiments.last_check",
   1605294507,
 );
-user_pref("services.settings.main.ml-inference-options.last_check", 1785325368);
+user_pref("services.settings.main.ml-inference-options.last_check", 1796721954);
 user_pref(
   "services.settings.main.ml-model-allow-deny-list.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.ml-onnx-runtime.last_check", 1785325368);
+user_pref("services.settings.main.ml-onnx-runtime.last_check", 1796721954);
 user_pref(
   "services.settings.main.moz-essential-domain-fallbacks.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.ms-language-packs.last_check", 1785325368);
+user_pref("services.settings.main.ms-action-allowlists.last_check", 1796721954);
+user_pref("services.settings.main.ms-language-packs.last_check", 1796721954);
 user_pref(
   "services.settings.main.newtab-frecency-boosted-sponsors.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.newtab-wallpapers-v2.last_check", 1785325368);
+user_pref(
+  "services.settings.main.newtab-section-layouts.last_check",
+  1796721954,
+);
+user_pref(
+  "services.settings.main.newtab-sections-ordering.last_check",
+  1796721954,
+);
+user_pref("services.settings.main.newtab-wallpapers-v2.last_check", 1796721954);
 user_pref(
   "services.settings.main.nimbus-desktop-defaults.last_check",
   1743583028,
 );
 user_pref(
   "services.settings.main.nimbus-desktop-experiments.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.nimbus-secure-experiments.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.normandy-recipes-capabilities.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref("services.settings.main.normandy-recipes.last_check", 1575392826);
 user_pref("services.settings.main.onboarding.last_check", 1566406959);
 user_pref(
   "services.settings.main.partitioning-exempt-urls.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.password-recipes.last_check", 1785325368);
-user_pref("services.settings.main.password-rules.last_check", 1785325368);
+user_pref("services.settings.main.password-recipes.last_check", 1796721954);
+user_pref("services.settings.main.password-rules.last_check", 1796721954);
 user_pref(
   "services.settings.main.personality-provider-models.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.personality-provider-recipe.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.pioneer-study-addons-v1.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.pioneer-study-addons.last_check", 1785325368);
-user_pref("services.settings.main.public-suffix-list.last_check", 1785325368);
-user_pref("services.settings.main.query-stripping.last_check", 1785325368);
-user_pref("services.settings.main.remote-permissions.last_check", 1785325368);
+user_pref("services.settings.main.pioneer-study-addons.last_check", 1796721954);
+user_pref("services.settings.main.public-suffix-list.last_check", 1796721954);
+user_pref("services.settings.main.query-stripping.last_check", 1796721954);
+user_pref("services.settings.main.remote-permissions.last_check", 1796721954);
 user_pref(
   "services.settings.main.search-categorization.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.search-config-icons.last_check", 1785325368);
+user_pref("services.settings.main.search-config-icons.last_check", 1796721954);
 user_pref(
   "services.settings.main.search-config-overrides-v2.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.search-config-overrides.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.search-config-v2.last_check", 1785325368);
-user_pref("services.settings.main.search-config.last_check", 1785325368);
+user_pref("services.settings.main.search-config-v2.last_check", 1796721954);
+user_pref("services.settings.main.search-config-v3.last_check", 1796721954);
+user_pref("services.settings.main.search-config.last_check", 1796721954);
 user_pref(
   "services.settings.main.search-default-override-allowlist.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.search-telemetry-v2.last_check", 1785325368);
-user_pref("services.settings.main.search-telemetry.last_check", 1785325368);
-user_pref("services.settings.main.sites-classification.last_check", 1785325368);
+user_pref("services.settings.main.search-telemetry-v2.last_check", 1796721954);
+user_pref("services.settings.main.search-telemetry.last_check", 1796721954);
+user_pref("services.settings.main.sites-classification.last_check", 1796721954);
 user_pref(
   "services.settings.main.third-party-cookie-blocking-exempt-urls.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.tippytop.last_check", 1785325368);
-user_pref("services.settings.main.top-sites.last_check", 1785325368);
+user_pref("services.settings.main.tippytop.last_check", 1796721954);
+user_pref("services.settings.main.top-sites.last_check", 1796721954);
 user_pref(
   "services.settings.main.tracking-protection-lists.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.translations-identification-models.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.translations-models-v2.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.translations-models.last_check", 1785325368);
-user_pref("services.settings.main.translations-wasm.last_check", 1785325368);
+user_pref("services.settings.main.translations-models.last_check", 1796721954);
+user_pref("services.settings.main.translations-wasm.last_check", 1796721954);
 user_pref(
   "services.settings.main.url-classifier-exceptions.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.url-classifier-skip-urls.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.url-parser-default-unknown-schemes-interventions.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.urlbar-persisted-search-terms.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.vpn-serverlist.last_check", 1785325368);
+user_pref("services.settings.main.vpn-serverlist.last_check", 1796721954);
 user_pref(
   "services.settings.main.webcompat-interventions.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.main.websites-with-shared-credential-backends.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.main.whats-new-panel.last_check", 1785325368);
+user_pref("services.settings.main.whats-new-panel.last_check", 1796721954);
 user_pref(
   "services.settings.security-state.cert-revocations.last_check",
-  1785325368,
+  1796721954,
 );
 user_pref(
   "services.settings.security-state.intermediates.last_check",
-  1785325368,
+  1796721954,
 );
-user_pref("services.settings.security-state.onecrl.last_check", 1785325368);
+user_pref("services.settings.security-state.onecrl.last_check", 1796721954);
 user_pref("services.settings.security.onecrl.checked", 1656391097);
 user_pref("services.sync.clients.lastSync", "0");
 user_pref("services.sync.declinedEngines", "");
 user_pref("services.sync.engine.addresses.available", true);
 user_pref("services.sync.globalScore", 0);
 user_pref("services.sync.nextSync", 0);
+user_pref("services.sync.prefs.sync.app.shield.optoutstudies.enabled", false);
 user_pref("services.sync.tabs.lastSync", "0");
 user_pref(
   "sidebar.backupState",
-  '{"command":"viewBookmarksSidebar","panelOpen":false,"panelWidth":368,"bookmarksExpandedFolders":[],"launcherWidth":52,"launcherExpanded":false,"launcherVisible":false,"pinnedTabsHeight":0}',
+  '{"command":"","panelOpen":false,"bookmarksExpandedFolders":[],"launcherWidth":0,"launcherExpanded":false,"userLauncherVisible":false}',
 );
 user_pref(
   "sidebar.installed.extensions",
   "{446900e4-71c2-419f-a6a7-df9c091e268b}",
 );
-user_pref("sidebar.main.tools", "{446900e4-71c2-419f-a6a7-df9c091e268b}");
+user_pref(
+  "sidebar.main.tools",
+  "{446900e4-71c2-419f-a6a7-df9c091e268b},passwords",
+);
+user_pref("sidebar.new-sidebar.has-used", true);
+user_pref(
+  "sidebar.newTool.migration.passwords",
+  '{"visibilityPref":"browser.contextual-password-manager.enabled","alreadyShown":true}',
+);
 user_pref("sidebar.old-sidebar.has-used", true);
 user_pref("sidebar.position_start", false);
-user_pref("sidebar.visibility", "hide-on-close");
+user_pref("sidebar.visibility", "hide-launcher");
 user_pref("signon.firefoxRelay.feature", "disabled");
 user_pref("signon.importedFromSqlite", true);
 user_pref("signon.management.page.breach-alerts.enabled", false);
@@ -1257,13 +1233,17 @@ user_pref("signon.rememberSignons", false);
 user_pref("signon.rustMirror.migrationNeeded", true);
 user_pref("signon.storage.rust.active", true);
 user_pref("signon.usage.hasEntry", false);
-user_pref("storage.vacuum.last.content-prefs.sqlite", 1784123471);
+user_pref("storage.vacuum.last.content-prefs.sqlite", 1795747078);
 user_pref("storage.vacuum.last.index", 2);
-user_pref("storage.vacuum.last.places.sqlite", 1783753088);
+user_pref("storage.vacuum.last.places.sqlite", 1794298262);
 user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
+user_pref(
+  "toolkit.profiles.machineID",
+  "dc37f7ae12b1cb81ea6c835d5b15e164788e5fbf",
+);
 user_pref("toolkit.profiles.newProfileSubmitted", true);
 user_pref("toolkit.profiles.storeID", "e581a565");
-user_pref("toolkit.startup.last_success", 1785325286);
+user_pref("toolkit.startup.last_success", 1796728658);
 user_pref("toolkit.telemetry.archive.enabled", false);
 user_pref("toolkit.telemetry.bhrPing.enabled", false);
 user_pref(
@@ -1278,8 +1258,8 @@ user_pref("toolkit.telemetry.enabled", false);
 user_pref("toolkit.telemetry.firstShutdownPing.enabled", false);
 user_pref("toolkit.telemetry.hybridContent.enabled", false);
 user_pref("toolkit.telemetry.newProfilePing.enabled", false);
-user_pref("toolkit.telemetry.pioneer-new-studies-available", true);
-user_pref("toolkit.telemetry.previousBuildID", "20260727155516");
+user_pref("toolkit.telemetry.pioneer-new-studies-available", false);
+user_pref("toolkit.telemetry.previousBuildID", "20261207204500");
 user_pref("toolkit.telemetry.rejected", true);
 user_pref("toolkit.telemetry.reportingpolicy.firstRun", false);
 user_pref("toolkit.telemetry.server", "");
@@ -1294,7 +1274,7 @@ user_pref(
 user_pref("ui.submenuDelay", 0);
 user_pref("webgl.disabled", true);
 user_pref("widget.gtk.native-emoji-dialog", false);
-user_pref("widget.use-xdg-desktop-portal.file-picker", 1);
+user_pref("widget.use-xdg-desktop-portal.file-picker", 0);
 
-// fuckoff "Nova"-Theme
-user_pref("browser.nova.enabled", false);
+// extra
+user_pref("browser.display.show_image_placeholders", true);
