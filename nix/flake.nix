@@ -101,7 +101,7 @@
     var = {
       version = "27.05";
       editor = "nvim";
-      hostname = ["citrullus-lanatus" "starfish-small" "rigel-pc" "earendel"];
+      hostname = ["Eridani" "Lyra-Aurigae" "rigel-pc" "earendel"];
       users = ["rigel" "kelly" "marvin" "brandon"];
     };
 
