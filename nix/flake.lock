@@ -45,6 +45,18 @@
         "type": "github"
       }
     },
+    "firefox-userchrome-css": {
+      "flake": false,
+      "locked": {
+        "path": "../configs/.mozilla/firefox/chrome/userChrome.css",
+        "type": "path"
+      },
+      "original": {
+        "path": "../configs/.mozilla/firefox/chrome/userChrome.css",
+        "type": "path"
+      },
+      "parent": []
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -157,11 +169,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796619730,
-        "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
+        "lastModified": 1796789784,
+        "narHash": "sha256-WnMolpg8hxvE1yzIKxxQFkbpLQLkuvd9MYSG6LyC0Z0=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
+        "rev": "1748513f6af128eedd2a23996c0b7b0b7dfcfda8",
         "type": "github"
       },
       "original": {
@@ -179,11 +191,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1796649964,
-        "narHash": "sha256-B7lyzBkpLzfwLNxS7X0TiP3/dD6wiAmi/LHB1t2i1nE=",
+        "lastModified": 1796712143,
+        "narHash": "sha256-diSNbTOMC48iLTxHYYFAiF12zs+BKJrC5DnmLRyXTK4=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "46d1b5e820a1f633a15c3d342c6903125d632846",
+        "rev": "a4549d37eac9791a692b44de2ce2a0a3eb646b61",
         "type": "github"
       },
       "original": {
@@ -202,11 +214,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796601749,
-        "narHash": "sha256-vjpt91pcW8t1qOFc6fRfWrZ9EcOEhgNm7Tm8Ko0DfaY=",
+        "lastModified": 1796774549,
+        "narHash": "sha256-mLY9Cj7IReYVJP31B4G/Bbheyr0ny8avSON06xdMWxs=",
         "owner": "nix-community",
         "repo": "neovim-nightly-overlay",
-        "rev": "01f86b3e7fecacfeb5318d7f91c8fdabf2e286d0",
+        "rev": "9ba88f5b4ff993503646908d7f88b346229ab531",
         "type": "github"
       },
       "original": {
@@ -218,11 +230,11 @@
     "neovim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796563157,
-        "narHash": "sha256-Xy8bhmVSXxICsuau0Rwlwj/69Xhd5rvDjvrbpIfwG10=",
+        "lastModified": 1796735833,
+        "narHash": "sha256-w+Q/VoN6pAN9i1SWh3nQ86V/be5ekDPbJbA74S9AOFM=",
         "owner": "neovim",
         "repo": "neovim",
-        "rev": "701dce363b2afb15a6a82c6adc0c4f09b74ef9cd",
+        "rev": "4fe31d8fbb06f3c085ede7cab8d0490978f35d2a",
         "type": "github"
       },
       "original": {
@@ -306,6 +318,7 @@
     "root": {
       "inputs": {
         "alejandra": "alejandra",
+        "firefox-userchrome-css": "firefox-userchrome-css",
         "font-sddm-manual": "font-sddm-manual",
         "home-manager": "home-manager",
         "mangowm": "mangowm",
@@ -392,11 +405,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796242279,
-        "narHash": "sha256-74Vymuo8ExiPUyGjDYEzJxaI6xvqaOARwC6kYTmnWak=",
+        "lastModified": 1796767556,
+        "narHash": "sha256-VhaT5Bc/VtNfXi5Bqy1Dj3zzIVzAvgyZgYAXD06gAT0=",
         "owner": "Alexays",
         "repo": "Waybar",
-        "rev": "d1144f04c8663eb00443276a2de284f2bb3877d3",
+        "rev": "96cfff67dbdcec8547baad819640078d849c26d6",
         "type": "github"
       },
       "original": {
