@@ -1278,3 +1278,5 @@ user_pref("widget.use-xdg-desktop-portal.file-picker", 0);
 
 // extra
 user_pref("browser.display.show_image_placeholders", true);
+user_pref("privacy.sanitize.sanitizeOnShutdown", true);
+user_pref("privacy.clearOnShutdown_v2.downloads", true);
