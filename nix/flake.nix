@@ -61,6 +61,12 @@
       flake = false;
     };
 
+    # firefox userchrome css
+    firefox-userchrome-css = {
+      url = "path:../configs/.mozilla/firefox/chrome/userChrome.css";
+      flake = false;
+    };
+
     # paperpass = {
     #         url = "git+https://codeberg.org/rigel254/paperpass.git?ref=main";
     #         inputs.nixpkgs.follows = "nixpkgs";
