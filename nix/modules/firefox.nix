@@ -7,8 +7,9 @@
 }: let
   profiles_custom = lib.attrsets.mergeAttrsList [
     (lib.optionalAttrs (lib.elem info.host ["vm" "vm-btrfs" "vm-zfs" "netbook"]) {
-      # hostname = "${lib.elemAt info.hostname 0}";
       id = 0;
+      name = "dev-edition-default";
+      path = "${profiles_name}.default";
       isDefault = true;
       userChrome = ''
         .tab-text.tab-label {
@@ -43,20 +44,24 @@
       '';
     })
     (lib.optionalAttrs (lib.elem info.host ["pc" "earendel-rpi"]) {
-      # hostname = "${lib.elemAt info.hostname 2}";
       id = 0;
+      name = "dev-edition-default";
+      path = "${profiles_name}.default";
       isDefault = true;
       userChrome = builtins.readFile "./${inputs.firefox-userchrome-css}";
     })
   ];
 in {
+  # this issue (https://github.com/nix-community/home-manager/issues/5717)
+  # home.sessionVariables.MOZ_LEGACY_PROFILES = "1";
+
   programs = {
     firefox = {
       enable = true;
       package = pkgs.firefox-devedition;
       languagePacks = ["en-US"];
       profiles = {
-        default = profiles_custom;
+        "dev-edition-default" = profiles_custom;
       };
       policies = {
         "AIControls" = {
