@@ -6,8 +6,8 @@
   ...
 }: let 
   profiles_custom = lib.attrsets.mergeAttrsList [
-    (lib.optionalAttrs (lib.elem info.host [ "vm" "vm-btrfs" "vm-zfs" ]) {
-      hostname = "${lib.elemAt info.hostname 0}";
+    (lib.optionalAttrs (lib.elem info.host [ "vm" "vm-btrfs" "vm-zfs" "netbook" ]) {
+      # hostname = "${lib.elemAt info.hostname 0}";
       contents = {
               id = 0;
               isDefault = true;
@@ -44,88 +44,12 @@
               '';
       };
     })
-    (lib.optionalAttrs (info.host == "pc") {
-      hostname = "${lib.elemAt info.hostname 2}";
+    (lib.optionalAttrs (lib.elem info.host [ "pc" "earendel-rpi" ]) {
+      # hostname = "${lib.elemAt info.hostname 2}";
       contents = {
               id = 0;
               isDefault = true;
-              userChrome = builtins.readFile ${inputs.firefox-userchrome-css};
-      };
-    })
-    (lib.optionalAttrs (info.host == "netbook") {
-      hostname = "${lib.elemAt info.hostname 1}";
-      contents = {
-              id = 0;
-              isDefault = true;
-              userChrome = ''
-                        .tab-text.tab-label {
-                          font-size: 12px;
-                        }
-
-                        @-moz-document url(chrome://browser/content/browser.xhtml)
-                        {
-                          /* hide min max button */
-                          .titlebar-min,
-                          .titlebar-max,
-                          .titlebar-restore {
-                            display: none !important;
-                          }
-
-                          /*stop rounded tab*/
-                          :root {
-                            --border-radius-medium: 4px !important;
-                            --tab-background-color-selected: var(--toolbar-background-color) !important;
-                          }
-
-                          /*this is tab backgroun color when selected*/
-                          .tabbrowser-tab[selected] > .tab-stack > .tab-background,
-                          .tabbrowser-tab[multiselected] > .tab-stack > .tab-background {
-                            background-color: var(
-                              --toolbar-background-color,
-                              var(--toolbar-bgcolor)
-                            ) !important;
-                            background-image: none !important;
-                          }
-                        }
-              '';
-      };
-    })
-    (lib.optionalAttrs (info.host == "earendel-rpi") {
-      hostname = "${lib.elemAt info.hostname 3}";
-      contents = {
-              id = 0;
-              isDefault = true;
-              userChrome = ''
-                        .tab-text.tab-label {
-                          font-size: 12px;
-                        }
-
-                        @-moz-document url(chrome://browser/content/browser.xhtml)
-                        {
-                          /* hide min max button */
-                          .titlebar-min,
-                          .titlebar-max,
-                          .titlebar-restore {
-                            display: none !important;
-                          }
-
-                          /*stop rounded tab*/
-                          :root {
-                            --border-radius-medium: 4px !important;
-                            --tab-background-color-selected: var(--toolbar-background-color) !important;
-                          }
-
-                          /*this is tab backgroun color when selected*/
-                          .tabbrowser-tab[selected] > .tab-stack > .tab-background,
-                          .tabbrowser-tab[multiselected] > .tab-stack > .tab-background {
-                            background-color: var(
-                              --toolbar-background-color,
-                              var(--toolbar-bgcolor)
-                            ) !important;
-                            background-image: none !important;
-                          }
-                        }
-              '';
+              userChrome = builtins.readFile "./${inputs.firefox-userchrome-css}";
       };
     })
   ];
@@ -136,7 +60,7 @@ in {
       package = pkgs.firefox-devedition;
       languagePacks = ["en-US"];
       profiles = {
-        "${toString profiles_custom.hostname 0}" = profiles_custom.contents;
+        Default = profiles_custom.contents;
       };
       policies = {
         "AIControls" = {
