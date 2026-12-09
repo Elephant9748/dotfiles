@@ -89,7 +89,6 @@
       url = "github:kamadorueda/alejandra/4.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
   };
 
   outputs = inputs @ {
@@ -132,7 +131,6 @@
     packages = forAllSystems (system: import ./pkgs nixpkgs.legacyPackages.${system});
     # nix fmt --pretty .
     formatter = forAllSystems (system: inputs.alejandra.packages.${system}.default);
-
 
     nixosConfigurations = {
       vm = machine "vm" [];
