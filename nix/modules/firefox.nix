@@ -5,6 +5,17 @@
   info,
   ...
 }: let
+  profiles_name =
+    if info.host == "vm" || info.host == "vm-btrfs" || info.host == "vm-zfs"
+    then lib.elemAt info.hostname 0
+    else if info.host == "netbook"
+    then lib.elemAt info.hostname 1
+    else if info.host == "pc"
+    then lib.elemAt info.hostname 2
+    else if info.host == "earendel-rpi"
+    then lib.elemAt info.hostname 3
+    else lib.elemAt info.hostname 0;
+
   profiles_custom = lib.attrsets.mergeAttrsList [
     (lib.optionalAttrs (lib.elem info.host ["vm" "vm-btrfs" "vm-zfs" "netbook"]) {
       id = 0;
