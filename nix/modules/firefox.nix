@@ -59,7 +59,7 @@
       name = "dev-edition-default";
       path = "${profiles_name}.default";
       isDefault = true;
-      userChrome = builtins.readFile inputs.firefox-userchrome-css";
+      userChrome = builtins.readFile inputs.firefox-userchrome-css;
     })
   ];
 in {
