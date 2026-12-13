@@ -32,6 +32,7 @@
     fzf
     just
     e2fsprogs
+    sshfs
   ];
 
   security = {

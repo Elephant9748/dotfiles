@@ -48,6 +48,7 @@
     virtiofsd
     comma
     rustnet
+    sshfs
   ];
 
   security = {
