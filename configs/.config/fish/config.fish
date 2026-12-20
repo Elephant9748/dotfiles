@@ -129,6 +129,17 @@ else
         set ssh_auth_sock ""
 end
 
+# login via tty
+# if status --is-login
+#     if test (tty) = "/dev/tty1"; and test -z "$WAYLAND_DISPLAY"; and test -n "$XDG_VTNR"; and test "$XDG_VTNR" -eq 1
+#             exec start-hyprland
+#             # mangowm
+#             # set -gx WLR_NO_HARDWARE_CURSORS 1 # for vm pointer mouse upside down
+#             # exec mango -d
+#     end
+#
+# end
+
 
 if status --is-interactive
    clear
@@ -819,3 +830,7 @@ abbr -a snap_root 'sudo btrfs subvolume snapshot / /.snapshots/@root_linux-(unam
 abbr -a 7-c '7z a -mem=AES256 -tzip -p' # archive_name file_name_or_directories
 abbr -a 7-t '7z t' # archive_name file_name_or_directories
 abbr -a 7-x '7z x' # archive_name file_name_or_directories
+
+# sshfs
+abbr -a nixvm-open 'sshfs nixvm:/home/rigel/codes $HOME/sshfs-mount -C'
+abbr -a nixvm-close 'fusermount3 -u $HOME/sshfs-mount'
