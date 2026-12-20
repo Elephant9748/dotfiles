@@ -1,20 +1,22 @@
 {
   description = "Nixos Earendel";
 
+  outputs = {flake-parts, ...} @ inputs:
+    flake-parts.lib.mkFlake {inherit inputs;} (inputs.import-tree ./modules);
+
   inputs = {
     # STABLE
     # --------------------------------------------------------------
-    # nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
-    #
+    # nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.11";
+
     # home-manager = {
-    #        url = "github:nix-community/home-manager/release-25.11";
-    #        inputs.nixpkgs.follows = "nixpkgs"; }; 
-    # --------------------------------------------------------------
+    #        url = "github:nix-community/home-manager/release-27.11";
+    #        inputs.nixpkgs.follows = "nixpkgs"; }; --------------------------------------------------------------
 
     # UNSTABLE
     # --------------------------------------------------------------
-    # nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
+    # nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -90,82 +92,13 @@
       url = "github:kamadorueda/alejandra/4.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-  };
 
-  outputs = inputs @ {
-    self,
-    nixpkgs,
-    ...
-  }: let
-    inherit (self) outputs;
-
-    # for packages not flake configurations
-    systems = [
-      "aarch64-linux"
-      "x86_64-linux"
-    ];
-    var = {
-      version = "27.05";
-      editor = "nvim";
-      hostname = ["Eridani" "Lyra-Aurigae" "rigel-pc" "earendel"];
-      users = ["rigel" "kelly" "marvin" "brandon"];
+    import-tree = {
+      url = "github:denful/import-tree";
     };
-
-    forAllSystems = nixpkgs.lib.genAttrs systems;
-
-    machine = host: modules: let
-      info = var // {host = "${host}";};
-    in
-      nixpkgs.lib.nixosSystem {
-        specialArgs = {
-          inherit inputs outputs info;
-        };
-        modules =
-          [
-            ./machine/${host}
-          ]
-          ++ modules;
-      };
-  in {
-    # Your custom packages
-    # Accessible through 'nix build', 'nix shell', etc
-    packages = forAllSystems (system: import ./pkgs nixpkgs.legacyPackages.${system});
-    # nix fmt --pretty .
-    formatter = forAllSystems (system: inputs.alejandra.packages.${system}.default);
-
-    nixosConfigurations = {
-      vm = machine "vm" [];
-      netbook = machine "netbook" [];
-      pc = machine "pc" [];
-      vm-btrfs = machine "vm-btrfs" [
-        # ./overlays
-      ];
-      vm-zfs = machine "vm-zfs" [];
-      earendel-rpi = machine "earendel-rpi" [
-        inputs.nixos-hardware.nixosModules.raspberry-pi-4
-      ];
+    flake-parts = {
+      url = "github:hercules-ci/flake-parts";
+      inputs.nixpkgs-lib.follows = "nixpkgs";
     };
-
-    nixosMachines = forAllSystems (
-      system: let
-        # Filter the configurations to those that match the current system
-        matchingSystemConfigurations = nixpkgs.lib.filterAttrs (_: c: c.pkgs.stdenv.hostPlatform.system == system) self.nixosConfigurations;
-
-        # Map each matching configuration to its top-level system derivation
-        toplevelDerivations = nixpkgs.lib.mapAttrs (_: c: c.config.system.build.toplevel) matchingSystemConfigurations;
-      in
-        toplevelDerivations
-    );
-
-    # Executed by `nix flake check`
-    checks =
-      forAllSystems (
-        system:
-          {
-          }
-          # Add all our homemanager configurations
-          // (nixpkgs.lib.mapAttrs (_: c: c.activationPackage) (nixpkgs.lib.filterAttrs (_: c: c.pkgs.stdenv.hostPlatform.system == system) self.homeConfigurations))
-      )
-      // self.nixosMachines;
   };
 }

@@ -1,0 +1,67 @@
+topLevel @ {config, ...}: {
+  flake.modules.homeManager.full = {pkgs, ...}: {
+    # Let Home Manager install and manage itself.
+    # programs.home-manager.enable = true;
+
+    imports = with topLevel.config.flake.modules.homeManager; [
+      dconf
+      xdg
+      polkit
+      firefox
+      waybar
+      gtk
+      qt
+      hyprland
+      mango
+      gnupg-latest
+      # termusic
+      hyprpaper
+    ];
+
+    # home packages
+    home.packages = with pkgs; [
+      fastfetch
+      alacritty
+      nerd-fonts.jetbrains-mono
+      noto-fonts-cjk-sans
+      noto-fonts-cjk-serif
+      noto-fonts
+      cantarell-fonts
+      public-sans
+      tmux
+      rofi
+      wl-clipboard
+      imagemagick
+      pavucontrol
+      pulseaudio
+      nwg-look
+      rofi-power-menu
+      rofi-calc
+      cryptomator
+      libreoffice
+      obs-studio
+      qutebrowser
+      # firefox-devedition
+      wmctrl
+      termusic # issue doesnt pass test need current master branch
+      audacity
+      signal-desktop
+      mpv
+      grim
+      slurp
+      swappy
+      localsend
+      # gsettings-desktop-schemas
+      # glib
+      dconf
+      # rust-bin.stable.latest.default
+      rustup
+      dust
+      gparted-full
+      qpwgraph
+      # paperpass.packages.${pkgs.system}.default
+      # (callPackage ../../pkgs/lsend/nix {})
+      image-roll
+    ];
+  };
+}

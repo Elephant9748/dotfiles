@@ -32,7 +32,7 @@ clean-old $day:
 
 # show available configurations
 show:
-    nix flake show  --experimental-features 'nix-command flakes'
+    nix flake show  --experimental-features 'nix-command flakes' --all-systems
 
 # generate nixos config on this machine
 gen:
