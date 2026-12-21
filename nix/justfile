@@ -1,6 +1,16 @@
 set quiet
 bangbash := '#!/usr/bin/env bash'
 
+# Debug into json .#modules.nixos or .#nixosConfigurations.<host>
+debug-json $modules:
+    nix eval .#{{ modules }} --apply builtins.attrNames --json
+# Debug into raw .#modules.nixos or .#nixosConfigurations.<host>
+debug-raw $modules:
+    nix eval .#{{ modules }} --raw
+# Debug .#modules.nixos or .#nixosConfigurations.<host>
+debug $modules:
+    nix eval .#{{ modules }} 
+
 # nix flake check
 check:
     nix flake check --no-build --all-systems --verbose
