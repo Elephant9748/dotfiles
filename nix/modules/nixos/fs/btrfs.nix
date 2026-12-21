@@ -25,7 +25,7 @@
     };
 
     fileSystems."/boot" = {
-      device = "/dev/disk/by-label/EFI_BOOT";
+      device = "/dev/disk/by-label/EFI_NIX";
       fsType = "vfat";
       options = ["fmask=0022" "dmask=0022"];
     };

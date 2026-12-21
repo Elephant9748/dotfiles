@@ -163,7 +163,7 @@ nixos-disk-lvm-on-luks $block:
     lvcreate -l 100%FREE -n nix_root vg_nix
     lsblk -f
     printf "\033[0;33m:: Formatting\n\033[0m"
-    mkfs.fat -F32 -n EFI_BOOT "{{ block }}1"
+    mkfs.fat -F32 -n EFI_NIX "{{ block }}1"
     mkfs.ext4 -L NIX_LVM /dev/vg_nix/nix_root
     printf "\033[0;33m:: Mount\n\033[0m"
     mount /dev/vg_nix/nix_root /mnt
@@ -235,7 +235,7 @@ nixos-disk-zfs $block:
     # destroy GPT & MBR data structure
     sgdisk --zap-all {{ block }}
     # EFI
-    sgdisk -n 1:1m:+1G -t 1:ef00 -c 1:EFI_BOOT {{ block }}
+    sgdisk -n 1:1m:+1G -t 1:ef00 -c 1:EFI_NIX {{ block }}
     # swap partition
     sgdisk -n 2:0:+4G -t 2:8200 -c 2:NIX_SWAP {{ block }}
     # ZFS Native encryption
@@ -243,7 +243,7 @@ nixos-disk-zfs $block:
     # print drive
     sgdisk -p {{ block }}
     printf "\033[0;33m:: Formatting\n\033[0m"
-    mkfs.fat -F32 -n EFI_BOOT "{{ block }}1"
+    mkfs.fat -F32 -n EFI_NIX "{{ block }}1"
     printf "\033[0;33m:: swap partition\n\033[0m"
     mkswap -L NIX_SWAP "{{ block }}2"
     swapon "{{ block }}2"
@@ -304,7 +304,7 @@ nixos-disk-zfs-on-luks $block:
     # destroy GPT & MBR data structure
     sgdisk --zap-all {{ block }}
     # EFI
-    sgdisk -n 1:1m:+1G -t 1:ef00 -c 1:EFI_BOOT {{ block }}
+    sgdisk -n 1:1m:+1G -t 1:ef00 -c 1:EFI_NIX {{ block }}
     # swap partition
     sgdisk -n 2:0:+4G -t 2:8200 -c 2:NIX_SWAP {{ block }}
     # ZFS on luks
@@ -316,7 +316,7 @@ nixos-disk-zfs-on-luks $block:
     # print drive
     sgdisk -p {{ block }}
     printf "\033[0;33m:: Formatting\n\033[0m"
-    mkfs.fat -F32 -n EFI_BOOT "{{ block }}1"
+    mkfs.fat -F32 -n EFI_NIX "{{ block }}1"
     printf "\033[0;33m:: swap partition\n\033[0m"
     mkswap -L NIX_SWAP "{{ block }}2"
     swapon "{{ block }}2"

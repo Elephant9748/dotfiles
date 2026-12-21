@@ -25,7 +25,7 @@
     };
 
     fileSystems."/boot" = {
-      device = "/dev/disk/by-uuid/NIX_BOOT";
+      device = "/dev/disk/by-uuid/NIX_NIX";
       fsType = "vfat";
       options = ["fmask=0022" "dmask=0022"];
     };
