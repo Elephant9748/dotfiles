@@ -37,7 +37,7 @@ in {
         versionHome = config.nixosMachines."vm-zfs".version;
       };
 
-      "boot-zfs-${user}" = config.flake.bootRegular.normal {
+      "boot-zfs-${user}" = config.flake.bootZfs.zfs {
         username = user;
         sshAuth = sshauth;
       };
