@@ -1,3 +1,15 @@
+# ZFS on Luks
+# ---------------------
+# boot.zfs.devNodes = "/dev/disk/by-id";
+# boot.initrd.luks.devices.NIX_LUKS = {
+#         device = "/dev/disk/by-label/NIX_LUKS";
+#         allowDiscards = true;
+# };
+#
+# ZFS native encryption
+# ---------------------
+# boot.zfs.devNodes = "/dev/disk/by-partuuid";
+
 {lib, ...}: {
   config.flake.bootZfs.zfs = {
     username,
@@ -45,9 +57,6 @@
           timeout = 2;
         };
         initrd = {
-          # -----------------------------------
-          # | zfs on luks enable  one of this |
-          # -----------------------------------
           # luks.devices.Nix-Luks-0fd9cedc = {
           # 	device = "/dev/disk/by-uuid/0fd9cedc-8210-47ea-a5fd-45a0b708eeb8";
           # 	allowDiscards = true;
