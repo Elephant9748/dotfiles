@@ -45,6 +45,8 @@ gen:
 # install nixos with flake
 install $machine *arg:
     # remote luks unlocking
+    # If something happens during nixos-install, it is probably due to low memory
+    # need swap or use nixos-install args: --max-jobs 2
     @if [[ ! -d "/mnt/etc/secrets/initrd" && (("{{ machine }}" = "vm" || "{{ machine }}" = "vm-btrfs") || "{{ machine }}" = "vm-zfs") ]]; then \
             sudo mkdir -p /mnt/etc/secrets/initrd; \
             sudo ssh-keygen -t ed25519 -N "" -f /mnt/etc/secrets/initrd/ssh_host_ed25519_key; \
@@ -54,6 +56,8 @@ install $machine *arg:
 # install nixos with flake from cache.nummtide.com
 install-through-cache $machine *arg:
     # remote luks unlocking
+    # If something happens during nixos-install, it is probably due to low memory
+    # need swap or use nixos-install args: --max-jobs 2
     @if [[ ! -d "/mnt/etc/secrets/initrd" && (("{{ machine }}" = "vm" || "{{ machine }}" = "vm-btrfs") || "{{ machine }}" = "vm-zfs") ]]; then \
             sudo mkdir -p /mnt/etc/secrets/initrd; \
             sudo ssh-keygen -t ed25519 -N "" -f /mnt/etc/secrets/initrd/ssh_host_ed25519_key; \
