@@ -40,6 +40,13 @@
     };
     flake.modules.nixos."services-netbook-${hostService}" = {pkgs, ...}: {
       services = {
+        logind = {
+          settings.Login.HandleLidSwitch = "ignore";
+        };
+        pipewire = {
+          enable = true;
+          pulse.enable = true;
+        };
         openssh = {
           enable = true;
           ports = [22];
@@ -59,6 +66,10 @@
     };
     flake.modules.nixos."services-pc-${hostService}" = {pkgs, ...}: {
       services = {
+        pipewire = {
+          enable = true;
+          pulse.enable = true;
+        };
         openssh = {
           enable = true;
           ports = [22];
