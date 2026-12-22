@@ -14,6 +14,7 @@ in {
     imports = with config.flake.modules.nixos;
       [
         fs-netbook
+        firmware
         graphics
         microcode-intel
         desktop

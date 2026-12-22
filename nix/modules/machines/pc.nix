@@ -13,6 +13,7 @@ in {
     imports = with config.flake.modules.nixos;
       [
         fs-pc
+        firmware
         graphics
         nvidia-gpu
         intel-gpu
