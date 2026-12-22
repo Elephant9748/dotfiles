@@ -54,7 +54,7 @@
         if hostName == "rigel-pc"
         then ../../../configs/.config/mango/nix/pc/autostart-nix.sh
         else if hostName == "Lyra-Aurigae"
-        then ../../../../configs/.config/mango/nix/netbook/autostart-nix.sh
+        then ../../../configs/.config/mango/nix/netbook/autostart-nix.sh
         else ../../../configs/.config/mango/nix/vm/autostart-nix.sh;
       recursive = true;
     };
