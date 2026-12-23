@@ -190,3 +190,9 @@ bind pager \Cd  next-line
 bind pager gg top
 bind pager G  bottom
 bind pager R  group-reply
+
+# # HTML rendering
+# auto_view text/html
+# alternative_order text/plain text/html
+# # URL extraction
+# macro index,pager \cb "<pipe-message>urlview<Enter>" "Extract and open URLs"

@@ -1,0 +1,10 @@
+text/html; w3m -dump -T text/html %s; copiousoutput
+
+# image/*; imv %s; test=test -n "$DISPLAY";
+# application/pdf; zathura %s; test=test -n "$DISPLAY";
+# application/pdf; pdftotext -layout %s -; copiousoutput
+# application/msword; libreoffice --writer %s; test=test -n "$DISPLAY";
+# application/vnd.openxmlformats-officedocument.wordprocessingml.document; libreoffice --writer %s; test=test -n "$DISPLAY";
+# application/vnd.msword; libreoffice --writer %s; test=test -n "$DISPLAY";
+# text/html; "$BROWSER" %s && exit 1; test=test -n "$DISPLAY"; needsterminal;
+# text/html; links -html-numbered-links 1 -dump %s; nametemplate=%s.html; copiousoutput;
