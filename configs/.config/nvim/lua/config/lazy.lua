@@ -27,7 +27,7 @@ vim.opt.rtp:prepend(lazypath)
 require("config.globals")
 require("config.keymaps")
 
--- vim.F.if_nil is deprecated
+-- vim.F.if_nil is deprecated (alias)
 if vim.nonnil then
   vim.F.if_nil = vim.nonnil
 end
