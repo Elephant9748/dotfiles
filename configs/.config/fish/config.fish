@@ -427,9 +427,9 @@ end
 abbr -a list_ssh_agent 'ps -e | grep \'ssh\' && cat $HOME/.ssh/ssh_auth_sock'
 function start_ssh_agent
         eval (ssh-agent -c) 
-        ssh-add ~/.ssh/brandon.earendel
-        ssh-add ~/.ssh/hive_wendy_ed25519 
-        ssh-add ~/.ssh/id_ed25519
+        ssh-add ~/.ssh/brandon
+        ssh-add ~/.ssh/hive_wendy_mldsa
+        ssh-add ~/.ssh/id_ecdsa
         echo $SSH_AUTH_SOCK > $HOME/.ssh/ssh_auth_sock
         timeout_ssh_agent
 end
@@ -438,9 +438,9 @@ end
 abbr -a list_ssh_lan 'ps -e | grep \'ssh\' && cat $HOME/.ssh/ssh_auth_sock'
 function start_ssh_agent_lan
         eval (ssh-agent -c) 
-        ssh-add ~/.ssh/rpi_earendel_ed25519 
-        ssh-add ~/.ssh/hive_wendy_ed25519 
-        ssh-add ~/.ssh/rick_phoebe_ed25519 
+        ssh-add ~/.ssh/brandon
+        ssh-add ~/.ssh/hive_wendy_mldsa
+        ssh-add ~/.ssh/kate_opnsense
         echo $SSH_AUTH_SOCK > $HOME/.ssh/ssh_auth_sock
         timeout_ssh_agent
 end
@@ -463,7 +463,7 @@ end
 #ssh-agent github start 
 function start_ssh_agent_only_git
         eval (ssh-agent -c) 
-        ssh-add ~/.ssh/id_ed25519
+        ssh-add ~/.ssh/id_ecdsa
         echo $SSH_AUTH_SOCK > $HOME/.ssh/ssh_auth_sock
         timeout_ssh_agent
 end
