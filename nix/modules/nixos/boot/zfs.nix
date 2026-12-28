@@ -136,8 +136,8 @@
                   authorizedKeys = sshAuth;
                   # need to execute so ssh can start in initrd -->
                   # mkdir -p /etc/secrets/initrd
-                  # ssh-keygen -t ed25519 -N "" -f /etc/secrets/initrd/ssh_host_ed25519_key
-                  hostKeys = ["/etc/secrets/initrd/ssh_host_ed25519_key"];
+                  # ssh-keygen -t mldsa44-ed25519 -a 100 -N "" -f /mnt/etc/secrets/initrd/ssh_host_mldsa44_key
+                  hostKeys = ["/etc/secrets/initrd/ssh_host_mldsa44_key"];
                   # shell = "/usr/bin/systemd-tty-ask-password-agent";
                 };
               };

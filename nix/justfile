@@ -49,7 +49,7 @@ install $machine *arg:
     # need swap or use nixos-install args: --max-jobs 2
     @if [[ ! -d "/mnt/etc/secrets/initrd" && (("{{ machine }}" = "vm" || "{{ machine }}" = "vm-btrfs") || "{{ machine }}" = "vm-zfs") ]]; then \
             sudo mkdir -p /mnt/etc/secrets/initrd; \
-            sudo ssh-keygen -t ed25519 -N "" -f /mnt/etc/secrets/initrd/ssh_host_ed25519_key; \
+            sudo ssh-keygen -t mldsa44-ed25519 -a 100 -N "" -f /mnt/etc/secrets/initrd/ssh_host_mldsa44_key; \
     fi
     @echo run nixos-install...
     sudo nixos-install --flake .#{{ machine }} {{ arg }}
@@ -60,7 +60,7 @@ install-through-cache $machine *arg:
     # need swap or use nixos-install args: --max-jobs 2
     @if [[ ! -d "/mnt/etc/secrets/initrd" && (("{{ machine }}" = "vm" || "{{ machine }}" = "vm-btrfs") || "{{ machine }}" = "vm-zfs") ]]; then \
             sudo mkdir -p /mnt/etc/secrets/initrd; \
-            sudo ssh-keygen -t ed25519 -N "" -f /mnt/etc/secrets/initrd/ssh_host_ed25519_key; \
+            sudo ssh-keygen -t mldsa44-ed25519 -a 100 -N "" -f /mnt/etc/secrets/initrd/ssh_host_mldsa44_key; \
     fi
     @echo run nixos-install...
     sudo nixos-install \
