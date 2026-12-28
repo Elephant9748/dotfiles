@@ -13,6 +13,9 @@
   config.flake.bootZfs.zfs = {
     username,
     sshAuth,
+    encryptNative,
+    encryptLuks,
+    noEncrypt,
   }: {
     flake.modules.nixos."boot-zfs-${username}" = {
       config,
@@ -74,7 +77,17 @@
 
         {
           # define local options here
-          zfsDiskEnc.native = true;
+          zfsDiskEnc = mkMerge [
+            (mkIf encryptNative {
+              native = true;
+            })
+            (mkIf encryptLuks {
+              luks = true;
+            })
+            (mkIf noEncrypt {
+              disable = true;
+            })
+          ];
 
           # Use latest kernel.
           boot.kernelPackages = latestKernelPackage;

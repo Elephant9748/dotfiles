@@ -40,6 +40,9 @@ in {
       "boot-zfs-${user}" = config.flake.bootZfs.zfs {
         username = user;
         sshAuth = sshauth;
+        encryptNative = true;
+        encryptLuks = false;
+        noEncrypt = false;
       };
       "ssh-${user}" = config.flake.genSSH.ssh {
         userssh = user;
