@@ -27,6 +27,11 @@ vim.opt.rtp:prepend(lazypath)
 require("config.globals")
 require("config.keymaps")
 
+-- vim.F.if_nil is deprecated
+if vim.nonnil then
+  vim.F.if_nil = vim.nonnil
+end
+
 -- Setup lazy.nvim
 require("lazy").setup({
   spec = {
