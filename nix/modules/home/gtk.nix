@@ -42,6 +42,17 @@
           gtk-application-prefer-dark-theme = 1;
           gtk-enable-primary-paste = false;
         };
+        bookmarks = [
+          "file:///home/rigel/Documents"
+          "file:///home/rigel/Music"
+          "file:///home/rigel/Pictures"
+          "file:///home/rigel/Videos"
+          "file:///home/rigel/Downloads"
+          "file:///home/rigel/.nextcloud"
+          "file:///mnt/d"
+          "file:///mnt/e"
+          "file:///home/rigel/.local/share/Cryptomator/mnt cryptomator-mount"
+        ];
       };
       gtk4 = {
         enable = true;
