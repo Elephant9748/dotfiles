@@ -169,7 +169,7 @@
 
           # Overview Setting
           hotarea_size = 10;
-          enable_hotarea = 1;
+          # enable_hotarea = 1;
           overview_gap_inner = 5;
           overview_gap_outer = 30;
           # Misc
