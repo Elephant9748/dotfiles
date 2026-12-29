@@ -61,7 +61,7 @@ topLevel @ {config, ...}: {
       qpwgraph
       # paperpass.packages.${pkgs.system}.default
       # (callPackage ../../pkgs/lsend/nix {})
-      image-roll
+      cosmic-viewer
     ];
   };
 }

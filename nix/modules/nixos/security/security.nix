@@ -41,6 +41,7 @@
       };
       polkit = {
         enable = true;
+        enablePkexecWrapper = true;
       };
     };
   };

@@ -18,5 +18,18 @@
         "steam-unwrapped"
         "steam-run"
       ];
+
+    # this just temp until 29 Dec 2026 commit merge into unstable
+    nixpkgs.overlays = [
+      (final: prev: {
+        pythonPackagesExtensions =
+          prev.pythonPackagesExtensions
+          ++ [
+            (pyFinal: pyPrev: {
+              pykeepass = pyPrev.pykeepass.overridePythonAttrs (_: {doCheck = false;});
+            })
+          ];
+      })
+    ];
   };
 }
