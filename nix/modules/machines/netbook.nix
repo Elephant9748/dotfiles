@@ -15,6 +15,7 @@ in {
       [
         fs-netbook
         firmware
+        sched-ext_bpfland
         graphics
         microcode-intel
         desktop

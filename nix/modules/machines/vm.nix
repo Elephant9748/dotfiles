@@ -14,6 +14,7 @@ in {
       [
         ext4
         server
+        sched-ext_rusty
         graphics
         pkgs-vm
       ]

@@ -1,5 +1,11 @@
+# To check if running 
+# -------------------------------------
+# systemctl status scx_loader.service
+# or 
+# cat /sys/kernel/sched_ext/root/ops
+# -------------------------------------
 {
-  flake.modules.nixos."sched-ext" = {pkgs, ...}: {
+  flake.modules.nixos."sched-ext_rusty" = {pkgs, ...}: {
     # environment.systemPackages = with pkgs; [
     #   scx-loader
     # ];
@@ -7,12 +13,13 @@
     # see other options: https://github.com/sched-ext/scx/blob/main/scheds/README.md
     services.scx-loader.config.default_sched = "scx_rusty";
     # boot.kernelPackages = pkgs.linuxPackages_latest;
-
-    # To check if running 
-    # -------------------------------------
-    # systemctl status scx_loader.service
-    # or 
-    # cat /sys/kernel/sched_ext/root/ops
-    # -------------------------------------
+  };
+  flake.modules.nixos."sched-ext_bpfland" = {pkgs, ...}: {
+    services.scx-loader.enable = true;
+    services.scx-loader.config.default_sched = "scx_bpfland";
+  };
+  flake.modules.nixos."sched-ext_lavd" = {pkgs, ...}: {
+    services.scx-loader.enable = true;
+    services.scx-loader.config.default_sched = "scx_lavd";
   };
 }

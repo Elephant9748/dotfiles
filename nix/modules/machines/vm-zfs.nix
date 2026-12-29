@@ -15,6 +15,7 @@ in {
       [
         zfs
         server
+        sched-ext_rusty
         graphics
         pkgs-vm
       ]

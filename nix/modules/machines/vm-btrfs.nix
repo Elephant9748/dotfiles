@@ -15,6 +15,7 @@ in {
       [
         btrfs
         # server
+        sched-ext_bpfland
         desktop
         graphics
         pkgs-vm
