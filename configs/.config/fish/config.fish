@@ -2,28 +2,47 @@ function fish_greeting
 	echo 
 	echo -e (uname -ro | awk '{print " \\\\e[1mOS: \\\\e[0;32m"$0"\\\\e[0m"}')
 	echo -en (uptime -p | sed 's/^up //' | awk '{print " \\\\e[1mUptime: \\\\e[0;32m"$0"\\\\e[0m"}') # packages procps
-    echo -e (timedatectl show -P NTPSynchronized | awk '{if ($0=="yes") print " \\\\e[1mNtp: \\\\e[0;32mOk\\\\e[0m";else print " \\\\e[1mNtp: \\\\033[0;31mOops!\\\\e[0m"}')
+    echo -e (timedatectl show -P NTPSynchronized \
+            | awk '{if ($0=="yes") print " \\\\e[1mNtp: \\\\e[0;32mOk\\\\e[0m";else print " \\\\e[1mNtp: \\\\033[0;31mOops!\\\\e[0m"}')
 	echo -e (uname -n | awk '{print " \\\\e[1mHostname: \\\\e[0;32m"$0"\\\\e[0m"}') # packages lsb-release
     if command -v lsb_release > /dev/null
-            echo -e (lsb_release -d | awk -F ':' '/Description/ {gsub("\t","",$2);print " \\\\e[1mDescription: \\\\e[0;32m"$2"\\\\e[0m"; exit}')
+            echo -e (lsb_release -d \
+                    | awk -F ':' '/Description/ {gsub("\t","",$2);print " \\\\e[1mDescription: \\\\e[0;32m"$2"\\\\e[0m"; exit}')
     end
     echo -e (awk -F ':' '/model name/ {print " \\\\e[1mCPU: \\\\e[0;32m"$2"\\\\e[0m"; exit}' /proc/cpuinfo)
     if command -v lspci > /dev/null
         set vgacount (lspci | grep -E "VGA" | wc -l)
         set 3dcount (lspci | grep -E "3D controller" | wc -l)
         if test $vgacount -gt 1
-                echo -e (lspci | grep -E "VGA" | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-                echo -e (lspci | grep -E "3D controller" | tail -n 1 | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+                echo -e (lspci | grep -E "VGA" \
+                        | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+                echo -e (lspci | grep -E "3D controller" | tail -n 1 \
+                        | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
         else if test $3dcount -gt 1
-                echo -e (lspci | grep -E "VGA" | tail -n 1 | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-                echo -e (lspci | grep -E "3D controller" | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+                echo -e (lspci | grep -E "VGA" | tail -n 1 \
+                        | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+                echo -e (lspci | grep -E "3D controller" \
+                        | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
         else
-                echo -e (lspci | grep -E "VGA" | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-                echo -e (lspci | grep -E "3D controller" | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+                echo -e (lspci | grep -E "VGA" \
+                        | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+                echo -e (lspci | grep -E "3D controller" \
+                        | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
         end
     end
-	echo -e (echo $XDG_SESSION_TYPE | awk '{print " \\\\e[1mSession: \\\\e[0;32m"$0"\\\\e[0m"}')(echo $XDG_CURRENT_DESKTOP | awk '{print " \\\\e[0;32m"$0"\\\\e[0m"}')
+	echo -e (echo $XDG_SESSION_TYPE \
+            | awk '{print " \\\\e[1mSession: \\\\e[0;32m"$0"\\\\e[0m"}')\
+            (echo $XDG_CURRENT_DESKTOP | awk '{print " \\\\e[0;32m"$0"\\\\e[0m"}')
     echo -e (whoami | awk '{print " \\\\e[1mUser: \\\\e[0;32m"$0"\\\\e[0m"}')
+
+    echo -en (cat /sys/kernel/sched_ext/state \
+            | awk '{if ($0=="enabled") print " \\\\e[1mSched-Ext: \\\\e[0;32m"$0"\\\\e[0m";\
+            else print " \\\\e[1mSched-Ext: \\\\033[0;90m"$0"\\\\e[0m"}')
+    if command -v scxctl > /dev/null
+            echo -e (scxctl get | awk '{if ($2!="scx") print " \\\\e[0;90m"$2"\\\\e[0m";\
+                    print "";exit}')
+    end
+
 	echo -e " \\e[1mDisk usage:\\e[0m"
 	echo
 	echo -ne (\
