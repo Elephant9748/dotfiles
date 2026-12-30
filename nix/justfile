@@ -437,33 +437,22 @@ to-host-nix:
 
     if command -v rsync &> /dev/null; then
             rsync -azP ../configs/.config/alacritty $HOME/.config/ && \
-            # rsync -azP ../configs/.config/bspwm $HOME/.config/ && \
             rsync -azP ../configs/.config/fish $HOME/.config/ && \
             rsync -azP ../configs/.config/nvim $HOME/.config/ && \
             rsync -azP ../configs/.config/polybar $HOME/.config/ && \
             rsync -azP ../configs/.config/rofi $HOME/.config/ && \
-            rsync -azP ../configs/.config/sxhkd $HOME/.config/ && \
-            # rsync -azP ../configs/.config/waybar $HOME/.config/ && \
-            # rsync -azP ../configs/.config/hypr $HOME/.config/ && \
-            # rsync -azP ../configs/.config/mango $HOME/.config/ && \
             rsync -azP ../configs/.config/cosmic $HOME/.config/ && \
             rsync -azP ../configs/.config/swappy $HOME/.config/ && \
             rsync -azP ../configs/.config/dunst $HOME/.config/ && \
             rsync -azP ../configs/.config/yazi $HOME/.config/ && \
-            # rsync -azP ../configs/.config/gtk-3.0 $HOME/.config/ && \
-            # rsync -azP ../configs/.config/gtk-4.0 $HOME/.config/ && \
-            # rsync -azP configs/.config/qt6ct $HOME/.config/ && \
-            # rsync -azP configs/.config/qt5ct $HOME/.config/ && \
             rsync -azP ../configs/.config/bottom $HOME/.config/ && \
             rsync -azP ../configs/.config/bat $HOME/.config/ && \
+            rsync -azP configs/.config/rustnet $HOME/.config/ && \
+            # mimeapps list
+            rsync -azP configs/.config/mimeapps.list $HOME/.config/ && \
             # theme
             rsync -azP ../configs/.themes $HOME/ && \
             # icon
             rsync -azP ../configs/icons/* $HOME/.local/share/icons/ && \
             rsync -azP ../configs/tmux/.tmux.conf $HOME/
-
-            # !need sudo,doas
-            # sddm look
-            # sudo rsync -azP ../configs/sddm/sddm-astronaut-theme /usr/share/sddm/themes/
-            # sudo rsync -azP ../configs/sddm/sddm.conf.d/ /usr/lib/sddm/sddm.conf.d/
     fi
