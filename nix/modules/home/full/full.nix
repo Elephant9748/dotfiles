@@ -59,7 +59,7 @@ topLevel @ {config, ...}: {
       dust
       gparted-full
       qpwgraph
-      # paperpass.packages.${pkgs.system}.default
+      # paperpass.packages.${pkgs.stdenv.hostPlatform.system}.default
       # (callPackage ../../pkgs/lsend/nix {})
       cosmic-viewer
     ];

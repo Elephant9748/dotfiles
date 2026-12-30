@@ -72,7 +72,7 @@ topLevel @ {config, ...}: {
       sunshine
       moonlight-qt
       appimage-run
-      # paperpass.packages.${pkgs.system}.default
+      # paperpass.packages.${pkgs.stdenv.hostPlatform.system}.default
       image-roll
     ];
   };

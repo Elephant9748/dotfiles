@@ -74,7 +74,7 @@ topLevel @ {config, ...}: {
       glmark2
       mesa-demos
       appimage-run
-      # paperpass.packages.${pkgs.system}.default
+      # paperpass.packages.${pkgs.stdenv.hostPlatform.system}.default
       image-roll
       swappy
     ];
