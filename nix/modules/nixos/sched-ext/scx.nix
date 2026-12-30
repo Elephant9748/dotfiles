@@ -3,7 +3,10 @@
 # systemctl status scx_loader.service
 # or 
 # cat /sys/kernel/sched_ext/root/ops
+# or
+# cat /sys/kernel/sched_ext/state
 # -------------------------------------
+
 {
   flake.modules.nixos."sched-ext_rusty" = {pkgs, ...}: {
     # environment.systemPackages = with pkgs; [

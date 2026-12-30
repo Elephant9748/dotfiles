@@ -35,3 +35,12 @@ sudo scx_rusty
 | **Server / compile / throughput**         | `scx_rusty` or just EEVDF | In a June 2026 independent benchmark, EEVDF was tied for fastest on compile/stress workloads while `scx_lavd` was ~8% slower. `scx_rusty` excels on many-core / multi-socket boxes |
 | **Multi-tenant / cgroup isolation**       | `scx_layered`             | TOML-declared layers with guaranteed CPU per tenant                                                                                                                                |
 | **Audio / XR soft-real-time**             | `scx_cosmos`              | Deadline-based, locality-optimised                                                                                                                                                 |
+
+misc:
+
+```
+# show sched-ext run
+cat /sys/kernel/sched_ext/state
+# what type sched-ext run
+cat /sys/kernel/sched_ext/root/ops
+```
