@@ -110,7 +110,9 @@ query $query:
 # flake update
 flake-up:
     nix flake update
-    # nix --extra-experimental-features "nix-command flake" build .#machine
+# flake update from liveiso
+flake-up2:
+    nix --extra-experimental-features "nix-command flakes" flake update
 
 # rsync fish config to host manual
 to-host-fish $user:
