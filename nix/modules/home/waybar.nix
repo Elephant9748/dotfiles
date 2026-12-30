@@ -27,7 +27,7 @@
           position = "bottom";
           "modules-left" = ["clock" "hyprland/workspaces"];
           "modules-center" = ["hyprland/window"];
-          "modules-right" = ["network" "custom/weather" "custom/wall" "pulseaudio/slider" "pulseaudio" "custom/wall" "cpu" "memory" "custom/wall" "battery" "privacy" "tray"];
+          "modules-right" = ["network" "custom/weather" "custom/sched_ext"  "custom/wall" "pulseaudio/slider" "pulseaudio" "custom/wall" "cpu" "memory" "custom/wall" "battery" "privacy" "tray"];
           "hyprland/window" = {
             "format" = "{class}: {title}";
           };
@@ -74,6 +74,13 @@
           };
           "custom/weather" = {
             "exec" = "~/.local/bin/weather Cikalong-kulon";
+            "return-type" = "json";
+            "format" = "{} ";
+            "tooltip" = true;
+            "interval" = "7200";
+          };
+          "custom/sched_ext" = {
+            "exec" = "~/.local/bin/sched_ext_info";
             "return-type" = "json";
             "format" = "{} ";
             "tooltip" = true;

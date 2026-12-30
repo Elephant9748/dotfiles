@@ -13,8 +13,8 @@ do
             echo "{\"text\":\"<span color='#3C3836'>eevdf</span>\", \"tooltip\":\"$tooltip\"}"
             exit
         else
-            tooltip="<span color='#3C3836'>$tooltip</span>"
-            echo "{\"text\":\"<span color='#3C3836'>$text</span>\", \"tooltip\":\"$tooltip\"}"
+            tooltip="<span color='#98971A'>$tooltip</span>"
+            echo "{\"text\":\"<span color='#D79921'>$text</span>\", \"tooltip\":\"$tooltip\"}"
             exit
         fi
     fi
