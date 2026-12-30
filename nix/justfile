@@ -454,9 +454,9 @@ to-host-nix:
             rsync -azP ../configs/.config/yazi $HOME/.config/ && \
             rsync -azP ../configs/.config/bottom $HOME/.config/ && \
             rsync -azP ../configs/.config/bat $HOME/.config/ && \
-            rsync -azP configs/.config/rustnet $HOME/.config/ && \
+            rsync -azP ../configs/.config/rustnet $HOME/.config/ && \
             # mimeapps list
-            rsync -azP configs/.config/mimeapps.list $HOME/.config/ && \
+            rsync -azP ../configs/.config/mimeapps.list $HOME/.config/ && \
             # theme
             rsync -azP ../configs/.themes $HOME/ && \
             # icon
