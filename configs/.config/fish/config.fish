@@ -18,7 +18,7 @@ function fish_greeting
                         | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
                 echo -e (lspci | grep -E "3D controller" | tail -n 1 \
                         | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-        else if test $3dcount -gt 1
+        else if test $3dcount -gt 0
                 echo -e (lspci | grep -E "VGA" | tail -n 1 \
                         | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
                 echo -e (lspci | grep -E "3D controller" \
@@ -26,8 +26,8 @@ function fish_greeting
         else
                 echo -e (lspci | grep -E "VGA" \
                         | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-                echo -e (lspci | grep -E "3D controller" \
-                        | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+                # echo -e (lspci | grep -E "3D controller" \
+                #         | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
         end
     end
 	echo -e (echo $XDG_SESSION_TYPE \

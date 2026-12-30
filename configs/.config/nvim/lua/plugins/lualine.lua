@@ -10,7 +10,7 @@ return {
                           {
                                   'hostname',
                                   icon = '󰆧',
-                                  color = { fg = '#A89984', bg = '#1D2021' },
+                                  color = { fg = '#99981C', bg = '#272728' },
                                   separator = {  left = '', right = ''},
                           },
                   },
