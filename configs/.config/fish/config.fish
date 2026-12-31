@@ -13,26 +13,24 @@ function fish_greeting
     if command -v lspci > /dev/null
         set vgacount (lspci | grep -E "VGA" | wc -l)
         set 3dcount (lspci | grep -E "3D controller" | wc -l)
-        if test $vgacount -gt 1
-                echo -e (lspci | grep -E "VGA" \
-                        | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-                echo -e (lspci | grep -E "3D controller" | tail -n 1 \
-                        | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-        else if test $3dcount -gt 0
-                echo -e (lspci | grep -E "VGA" | tail -n 1 \
-                        | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-                echo -e (lspci | grep -E "3D controller" \
-                        | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+        if test $vgacount -eq 0
+                printf "%s\n" (lspci | grep -E "3D controller" \
+                        | awk -F ':' '/3D/ {print " \033[1m3D:\033[0;32m"$3"\033[0m"}') # packages pciutils
+        else if test $3dcount -eq 0
+                printf "%s\n" (lspci | grep -E "VGA" | tail -n 1 \
+                        | awk -F ':' '/VGA/ {print " \033[1mVGA:\033[0;32m"$3"\033[0m"}') # packages pciutils
+        else if test $3dcount -eq 0; and test $vgacount -eq 0
+                printf ""
         else
-                echo -e (lspci | grep -E "VGA" \
-                        | awk -F ':' '/VGA/ {print " \\\\e[1mVGA:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
-                # echo -e (lspci | grep -E "3D controller" \
-                #         | awk -F ':' '/3D/ {print " \\\\e[1m3D:\\\\e[0;32m"$3"\\\\e[0m"; exit}') # packages pciutils
+                printf "%s\n" (lspci | grep -E "VGA" | tail -n 1 \
+                        | awk -F ':' '/VGA/ {print " \033[1mVGA:\033[0;32m"$3"\033[0m"}') # packages pciutils
+                printf "%s\n" (lspci | grep -E "3D controller" \
+                        | awk -F ':' '/3D/ {print " \033[1m3D:\033[0;32m"$3"\033[0m"}') # packages pciutils
         end
     end
 	echo -e (echo $XDG_SESSION_TYPE \
             | awk '{print " \\\\e[1mSession: \\\\e[0;32m"$0"\\\\e[0m"}')\
-            (echo $XDG_CURRENT_DESKTOP | awk '{print " \\\\e[0;32m"$0"\\\\e[0m"}')
+            (echo $XDG_CURRENT_DESKTOP | awk '{print "\\\\e[0;32m"$0"\\\\e[0m"}')
     echo -e (whoami | awk '{print " \\\\e[1mUser: \\\\e[0;32m"$0"\\\\e[0m"}')
 
     echo -en (cat /sys/kernel/sched_ext/state \
@@ -41,6 +39,8 @@ function fish_greeting
     if command -v scxctl > /dev/null
             echo -e (scxctl get | awk '{if ($2!="scx") print " \\\\e[0;90m"$2"\\\\e[0m";\
                     print "";exit}')
+    else
+            echo "";
     end
 
 	echo -e " \\e[1mDisk usage:\\e[0m"

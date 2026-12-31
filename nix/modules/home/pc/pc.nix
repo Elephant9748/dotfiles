@@ -77,6 +77,7 @@ topLevel @ {config, ...}: {
       # paperpass.packages.${pkgs.stdenv.hostPlatform.system}.default
       image-roll
       swappy
+      scx-loader
     ];
   };
 }
