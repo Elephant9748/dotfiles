@@ -13,7 +13,7 @@ do
         then
             tooltip=$(scxctl get)
         fi
-        if [[ $text == "scx" ]];
+        if [[ $text == "scx" || $text == "" ]];
         then
             tooltip="<span color='#3C3836'>$scx_status</span>"
             echo "{\"text\":\"<span color='#3C3836'>eevdf</span>\", \"tooltip\":\"$tooltip\"}"
