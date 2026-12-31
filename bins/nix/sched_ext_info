@@ -1,12 +1,18 @@
 #!/run/current-system/sw/bin/env bash
 for i in {1..3}
 do
-    scx=$(scxctl get | awk '{print $2}')
+    if command -v scxctl &> /dev/null;
+    then
+        scx=$(scxctl get | awk '{print $2}')
+    fi
     scx_status=$(cat /sys/kernel/sched_ext/state)
     if [[ $? == 0 ]]
     then
         text=$scx
-        tooltip=$(scxctl get)
+        if command -v scxctl &> /dev/null;
+        then
+            tooltip=$(scxctl get)
+        fi
         if [[ $text == "scx" ]];
         then
             tooltip="<span color='#3C3836'>$scx_status</span>"

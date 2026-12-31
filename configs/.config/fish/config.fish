@@ -17,12 +17,12 @@ function fish_greeting
                 printf "%s\n" (lspci | grep -E "3D controller" \
                         | awk -F ':' '/3D/ {print " \033[1m3D:\033[0;32m"$3"\033[0m"}') # packages pciutils
         else if test $3dcount -eq 0
-                printf "%s\n" (lspci | grep -E "VGA" | tail -n 1 \
+                printf "%s\n" (lspci | grep -E "VGA" \
                         | awk -F ':' '/VGA/ {print " \033[1mVGA:\033[0;32m"$3"\033[0m"}') # packages pciutils
         else if test $3dcount -eq 0; and test $vgacount -eq 0
                 printf ""
         else
-                printf "%s\n" (lspci | grep -E "VGA" | tail -n 1 \
+                printf "%s\n" (lspci | grep -E "VGA" \
                         | awk -F ':' '/VGA/ {print " \033[1mVGA:\033[0;32m"$3"\033[0m"}') # packages pciutils
                 printf "%s\n" (lspci | grep -E "3D controller" \
                         | awk -F ':' '/3D/ {print " \033[1m3D:\033[0;32m"$3"\033[0m"}') # packages pciutils
