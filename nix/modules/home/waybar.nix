@@ -27,7 +27,21 @@
           position = "bottom";
           "modules-left" = ["clock" "hyprland/workspaces"];
           "modules-center" = ["hyprland/window"];
-          "modules-right" = ["network" "custom/weather" "custom/sched_ext"  "custom/wall" "pulseaudio/slider" "pulseaudio" "custom/wall" "cpu" "memory" "custom/wall" "battery" "privacy" "tray"];
+          "modules-right" = [
+            "network"
+            "custom/weather"
+            "custom/sched_ext"
+            "custom/wall"
+            "pulseaudio/slider"
+            "pulseaudio"
+            "custom/wall"
+            "cpu"
+            "memory"
+            "custom/wall"
+            "battery"
+            "privacy"
+            "tray"
+          ];
           "hyprland/window" = {
             "format" = "{class}: {title}";
           };
