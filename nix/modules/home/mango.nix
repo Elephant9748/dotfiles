@@ -40,6 +40,13 @@
         height = 768;
         hz = 60;
       })
+      (lib.optionalAttrs (hostName == "nixiso") {
+        output = "HDMI-A-1";
+        resolution = "1920x1080@60";
+        width = 1920;
+        height = 1080;
+        hz = 60;
+      })
     ];
   in {
     imports = [

@@ -15,7 +15,6 @@ in {
   flake.modules.nixos."rpi4-image" = {modulesPath, ...}: {
     imports = with config.flake.modules.nixos;
       [
-        rpi-btrfs
         server
       ]
       ++ [
@@ -83,14 +82,6 @@ in {
         versionHome = config.nixosMachines."rpi4-image".version;
       };
 
-      # "boot-regular-${user}" = config.flake.bootRegular.normal {
-      #   username = user;
-      #   sshAuth = sshauth;
-      # };
-      "ssh-${user}" = config.flake.genSSH.ssh {
-        userssh = user;
-        sshAuth = sshauth;
-      };
       "fish-${user}" = config.flake.genFishShell.fish {userfish = user;};
       "services-vm-btrfs-${hostname}" = config.flake.genServices.service "${user}" "${hostname}";
     };
