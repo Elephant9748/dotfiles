@@ -4,31 +4,66 @@
   lib,
   ...
 }: let
-  inherit (config.flake.params."vm-btrfs") user hostname sshauth hash1 hash2;
+  inherit (config.flake.params."rpi4-image") user hostname sshauth hash1 hash2 ssid_name ssid_pass;
 in {
   # this for paramter or attrs that share accross modules.<name>
 
   # flake/host-config.nix
-  nixosMachines."rpi4-image" = {
-          system = "aarch64-linux";
-          version = "27.05";
-  };
+  # Dont need this for building sdImage
+  nixosMachines."rpi4-image" = {};
 
   flake.modules.nixos."rpi4-image" = {modulesPath, ...}: {
     imports = with config.flake.modules.nixos;
       [
-        btrfs
+        rpi-btrfs
         server
-        graphics
-        pkgs-vm
       ]
       ++ [
-        "${nixpkgs}/nixos/modules/installer/sd-card/sd-image-aarch64.nix"
+        "${modulesPath}/installer/sd-card/sd-image-aarch64.nix"
         inputs.nixos-hardware.nixosModules.raspberry-pi-4
-        ({lib, ...}:{
-                boot.supportedFilesystems.zfs = lib.mkForce false;
-                hardware.raspberry-pi.firmware.uboot.enable = true;
-        })
+
+        {
+          hardware.raspberry-pi.firmware.uboot.enable = true;
+          boot = {
+            supportedFilesystems = {
+              zfs = lib.mkForce false;
+              btrfs = true;
+              vfat = true;
+            };
+            initrd = {
+              availableKernelModules = ["btrfs"];
+            };
+          };
+          networking = {
+            wireless = {
+              enable = lib.mkForce false;
+              iwd = {
+                enable = true;
+                settings = {
+                  General = {
+                    AddressRandomization = "network";
+                    AddressRandomizationRange = "full";
+                  };
+                };
+              };
+            };
+          };
+          systemd.services.iwd-network = {
+            description = "Provision iwd hidden network";
+            after = ["iwd.service"];
+            wantedBy = ["multi-user.target"];
+            serviceConfig.ExecStart = ''
+              mkdir -p /var/lib/iwd
+              cat > /var/lib/iwd/${ssid_name}.psk <<EOF
+              [Settings]
+              Hidden=true
+              AutoConnect=true
+              [Security]
+              PreSharedKey=${ssid_pass}
+              EOF
+            '';
+          };
+        }
       ];
   };
 
@@ -44,14 +79,14 @@ in {
       "home-manager-${hostname}" = config.flake.genHomeManager.manager {
         userHomeManager = user;
         hostHomeManager = hostname;
-        fullHome = true;
+        fullHome = false;
         versionHome = config.nixosMachines."rpi4-image".version;
       };
 
-      "boot-regular-${user}" = config.flake.bootRegular.normal {
-        username = user;
-        sshAuth = sshauth;
-      };
+      # "boot-regular-${user}" = config.flake.bootRegular.normal {
+      #   username = user;
+      #   sshAuth = sshauth;
+      # };
       "ssh-${user}" = config.flake.genSSH.ssh {
         userssh = user;
         sshAuth = sshauth;
@@ -67,6 +102,7 @@ in {
       ++ lib.mapAttrsToList (name: genflake: genflake.flake.modules.nixos."${name}") cfgParams;
 
     system.stateVersion = "${config.nixosMachines."rpi4-image".version}";
+    nixpkgs.buildPlatform = lib.mkDefault "x86_64-linux";
     nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";
   };
 }

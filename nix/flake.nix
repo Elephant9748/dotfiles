@@ -83,16 +83,19 @@
 
     # --------------------------------------------------------------
 
-    # rpi
+    # rpi & other nixos-hardware
     nixos-hardware = {
       url = "github:NixOS/nixos-hardware/master";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    # formatter
     alejandra = {
       url = "github:kamadorueda/alejandra/6.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # dendritic
     import-tree = {
       url = "github:denful/import-tree";
     };

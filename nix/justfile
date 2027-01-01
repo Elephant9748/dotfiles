@@ -86,6 +86,16 @@ build-test $machine *arg:
 build $machine *arg:
     nixos-rebuild switch --flake .#{{ machine }} --ask-sudo-password {{ arg }}
 
+# build nixos image into sdImage or isoImage
+build-image $machine *arg:
+    @if [[ {{ machine }} == "rpi4-image" || {{ machine }} == "rpi5-image" ]]; then \
+            echo "use sdImage"; \
+            nix build .#nixosConfigurations.{{ machine }}.config.system.build.sdImage {{ arg }}; \
+            else \
+            echo "use isoImage"; \
+            nix build .#nixosConfigurations.{{ machine }}.config.system.build.isoImage {{ arg }}; \
+    fi
+
 # rebuild nixos with flake apply now live add -L to print all jobs ONLY BOOTLOADER
 build-bootloader $machine *arg:
     nixos-rebuild switch --install-bootloader --flake .#{{ machine }} --ask-sudo-password {{ arg }}
